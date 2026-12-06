@@ -523,7 +523,7 @@
 
 **怎么用它搞钱**：接"AI 剪辑代工"——按"大白话需求→成片"打包按条收费；或拿爆款改编方案给客户做选题服务。
 
-**来源**：[@Chenfacai0 原帖](https://x.com/Chenfacai0/status/2120044786300178835)（2026-11-10 14:44，经 fxtwitter API 核验）· 仓库 [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · ⭐82,591 · AGPL-3.0 · 最近推送 2026-11-16（GitHub API 核验；原帖链接 github.com/calesthio/OpenMontage 已重定向至此）
+**来源**：[@Chenfacai0 原帖](https://x.com/Chenfacai0/status/2120044786300178835)（2026-11-10 14:44，经 fxtwitter API 核验）· 仓库 [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · ⭐85,770 · AGPL-3.0 · 最近推送 2026-12-01（GitHub API 核验；原帖链接 github.com/calesthio/OpenMontage 已重定向至此）
 
 ### WorkBuddy 复刻 Vibe 知识大赏：不会剪辑也能出代码动画知识片（@jungeAGI）
 
@@ -1298,7 +1298,7 @@
 
 **怎么用它搞钱**：接"本地剪辑 + Agent 剪辑"代工单，按条收费；或把 Concat + MCP 搭成剪辑工作站卖给同行。
 
-**来源**：[jub0t/Concat](https://github.com/jub0t/Concat) · ⭐19765 · AGPL-3.0 · 最近推送 2026-11-23（GitHub API 核验，README 已读；经 @usuperman2017 帖引入）
+**来源**：[jub0t/Concat](https://github.com/jub0t/Concat) · ⭐24927 · AGPL-3.0 · 最近推送 2026-12-04（GitHub API 核验，README 已读；经 @usuperman2017 帖引入）
 
 ### OpenCreator
 
@@ -1871,6 +1871,97 @@
 
 **来源**：[oil-oil/oil-studio-skill](https://github.com/oil-oil/oil-studio-skill) · ⭐29 · MIT · 最近推送 2026-12-06（GitHub API 核验，README 已读）
 
+### Muse + Claude + muse-ugc-skills：出海 UGC 广告从脚本到自动剪辑成片（@x_sanjin）
+
+**核心提炼**
+- 解决什么问题：出海、TikTok 带货要大量"普通人拿着手机分享产品"的真人感广告素材，传统做法每条都要重拍重剪——Muse 配 Claude 和一套开源 Skills，从广告脚本、生图、生视频一路做到自动剪辑成片，换开头不用重拍整条。
+- 核心用法（4 步）：1) Claude 先写台词：把产品、目标用户、使用场景交代清楚（例：卖冲饮粉，先讲出门带瓶瓶罐罐有多麻烦，再接拆包装、倒水、冲泡，画面就有东西可拍）；2) Nano Banana Pro 做人物母图：先定下一个自然的人物形象，再结合产品图生成各个镜头的首帧，后面沿用同一张母图，减少人物和包装来回变样；3) Muse 分段生成视频：口播、拆包装、产品特写分开做，哪段翻车就重做哪段，不用整条重新抽卡；提示词小技巧：用 Yapper 风格描述口播，让人物像对着手机随口聊，而非端着产品念广告词；4) Hypit 负责剪成片：它能把剪辑安排写进文本文件，方便 Agent 修改，想在某句台词出现时插产品特写、弹字幕，就围绕那句话调整，不必自己反复拖时间轴。
+- 什么时候用 / 常见坑：做广告素材最方便的是换开头不用全部推倒重来——同一组产品镜头，搭配不同口播，继续做下一版；同一个产品、同一套脚本，换个演员就能出很多条；仓库免费开源（Frio99/muse-ugc-skills，28★ MIT，最近推送 2026-12-05，GitHub API 核验），模型调用和生成额度另算；帖子引用的 @0xEcho99 Article 发布于 12-05 19:29（窗口外），本条以 x_sanjin 帖本身 4 步为准，未单独计入该 Article。
+
+**适用场景**：做出海、TikTok 带货素材，需要批量出真人感 UGC 广告的团队与个人。
+
+**怎么用它搞钱**：接「出海 UGC 广告素材代做」——按「同一产品×多开头×多演员」打包报价；或把这套 Skills 流程做成带货素材代运营按月收费。
+
+**来源**：[@x_sanjin 原帖](https://x.com/x_sanjin/status/2129446475029709202)（2026-12-06 13:22，经 fxtwitter API 核验）· 仓库 [Frio99/muse-ugc-skills](https://github.com/Frio99/muse-ugc-skills) · ⭐28 · MIT · 最近推送 2026-12-05（GitHub API 核验）
+
+### Concat：ffmpeg 总装 + 剪映收尾，换成 Agent 能直接接管的开源剪辑器（@Felix__Duan）
+
+**核心提炼**
+- 解决什么问题：作者自己的剪法是 ffmpeg 自动剪辑引擎跑总装、剪映只做平台内收尾——但商业剪辑软件再顺手，也接不进自动化管线；Concat 是免费开源跨平台视频剪辑器（Rust 编写），定位 CapCut 平替，无水印、无账号、无订阅，关键在"剪辑器本身能改"：时间线、导出、快捷键全是代码，Agent 能直接接管剪辑环节。
+- 核心用法（3 点）：1) 对照原有分工：ffmpeg 引擎继续跑总装，Concat 替代"剪映收尾"那一环，把收尾也放进管线；2) Agent 接管：时间线、导出、快捷键都是代码，Agent 能直接接管剪辑环节、把 Agent 生成的视频素材一键拼成完整成片、支持批量生成多条视频；3) 迁移注意：作者自述没亲测，等装上剪一段自己的成片再报，配图为 AI 示意图。
+- 什么时候用 / 常见坑：仓库 jub0t/Concat 已在库内 GitHub 表（本条只补 X 角度的方法与工作流对照，不重复建表），星数刷新 19,765→24,927（AGPL-3.0，最近推送 2026-12-04，GitHub API 核验）；帖称"约 24.9k 星"与 API 实测一致。
+
+**适用场景**：已有 ffmpeg 剪辑引擎、想把收尾环节也交给 Agent 的创作者；想找 CapCut 平替、又要剪辑器能进自动化管线的人。
+
+**怎么用它搞钱**：接「Agent 剪辑管线搭建」——按「ffmpeg 总装 + Concat 收尾 + 批量出片」帮客户搭一条线，按项目收费。
+
+**来源**：[@Felix__Duan 原帖](https://x.com/Felix__Duan/status/2129448428530966588)（2026-12-06 13:30，经 fxtwitter API 核验）· 仓库 [jub0t/Concat](https://github.com/jub0t/Concat) · ⭐24,927 · AGPL-3.0 · 最近推送 2026-12-04（GitHub API 核验；已在库内 GitHub 表）
+
+### AutoClip v1.6.8：开源版 OpusClip，播客网课本机离线切短视频的 3 个真实硬伤 + 落地解法（@ssh2one）
+
+**核心提炼**
+- 解决什么问题：播客、访谈、网课、直播回放要批量切短视频，又拒绝高价订阅制、想本机离线或自配 API——AutoClip 是开源版 OpusClip，v1.6.8 刚发（12-05），作者深扒 Release 和近期 Issues，整理出 3 个真实硬伤 + 落地解法，装之前先看。
+- 核心用法（3 硬伤 + 解法）：1) 安装坑：安装包暂无苹果公证与系统签名，Mac 和 Win 首次打开都会弹窗拦住；桌面端只提供 Apple Silicon Mac 和 Win x64，Intel Mac 与 Linux 根本装不上——解法：Mac 终端跑一行 xattr 清除隔离属性（完整命令放首评），Win 在 SmartScreen 点"仍要运行"；Intel Mac 和 Linux 别折腾安装包，直接上官方 Docker Compose 网页版或 uvx autoclip-mcp 走 CLI；2) 算力坑：它只把字幕文本喂给大模型挑高光，Ollama 不会替你听译语音，视频没字幕时首次必须先装本地 Whisper / SenseVoice 运行时；无独显轻薄本硬跑本地转写加本地大模型分析，耗时极长且小模型容易切偏——解法：手里有现成 .srt 字幕直接导入跳过转写；长片务必先勾"仅处理前 30 分钟"测出片质量；无独显用户走混合方案——本地只留视频切片保隐私，字幕语义分析切云端低价 API（DeepSeek / Gemini / 百炼，一条长片也就几分钱）；3) 预期坑：本质靠人声语义找高光，不是万能"AI 剪映"，纯画面、没台词的素材极易切碎，自动断句和切入点也偶尔生硬，直接导出发平台质感不够——解法：把它定位成帮你干掉 80% 粗剪的初剪助手，善用 v1.6 新增的 AI Style Cloner 把爆款排版抽成复用模板，最后在内置剪辑器微调首尾再导出。
+- 什么时候用 / 常见坑：推荐入坑：需要把播客、访谈、网课、直播回放批量切短视频的人；直接劝退：拍无旁白纯风景 Vlog / 需要精细特效转场的人，或指望无独显轻薄本纯离线秒剪两小时长片的用户；时效说明：v1.6.8 已内置便携 Python 与 FFmpeg，还补上了渲染中断一键续传；Win11 上刚冒出 ChatGPT 订阅通道报 401 的反馈，建议先走常规 API Key 或本地 Ollama；仓库 zhouxiaoka/autoclip 22,426★ MIT，最近推送 2026-12-06（GitHub API 核验）；开源仓库和 Mac 放行命令在原帖首条评论区。
+
+**适用场景**：做播客、网课、访谈类长视频，想本机离线批量切短视频、又不想付订阅费的创作者。
+
+**怎么用它搞钱**：接「播客/网课切片代工」——按「AutoClip 初剪 80% + 人工精修收尾」报价，突出本机离线、隐私不上传；或把"喂 SRT + 混合云端分析"流程做成切片代运营。
+
+**来源**：[@ssh2one 原帖](https://x.com/ssh2one/status/2129450950142185794)（2026-12-06 13:40，经 fxtwitter API 核验）· 仓库 [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) · ⭐22,426 · MIT · 最近推送 2026-12-06（GitHub API 核验）
+
+### OpenMontage：丢一条喜欢的视频出 2–3 套复刻方案 + Backlot 逐环节审核（@locomeonn）
+
+**核心提炼**
+- 解决什么问题：AI 视频工具已经很多，但 OpenMontage 不是传统 AI 剪辑软件，而是一个开源 AI 视频制作工作流系统——最有意思的是可以直接丢给它一条自己喜欢的视频，它先分析原视频的字幕、镜头、节奏、关键帧和视觉风格，再给出 2–3 套新的创作方案，不是简单照搬，而是把原视频的结构和节奏拆出来、换成自己的主题重新制作。
+- 核心用法（4 点）：1) 复刻方案：丢喜欢的视频 → 分析字幕/镜头/节奏/关键帧/视觉风格 → 2–3 套新创作方案；2) 全流程接手：选题研究、脚本撰写、场景规划、素材生成、AI 配音、背景音乐、字幕、视频剪辑、转场、最终合成，长视频拆条、播客二创、多语言配音；3) 开源素材：不只是把几张图片做成动态视频，还能从 NASA、Archive.org、Wikimedia 等开放素材来源找真实视频片段，做纪录片式的视频内容；4) Backlot 看板：制作过程中可以查看每个环节，甚至能在正式渲染前逐个审核画面，避免 AI 一路生成到底、最后才发现方向错了。
+- 什么时候用 / 常见坑：它不是下载安装后就能像剪映一样用的软件，需要 Python、FFmpeg、Node.js，以及 Codex、Claude Code、Cursor 等能操作项目文件的 AI 编程助手；基础制作流程可以不配置付费 API，但想调用 Seedance、Kling、Veo 等生成模型，还是需要自己配置对应的 API 和预算；作者还没用自己的素材完整跑完一条生产流程，暂时不评价最终成片质量；仓库 OpenMontageInc/OpenMontage 85,770★ AGPL-3.0，最近推送 2026-12-01（GitHub API 核验）；库内 11-10 @Chenfacai0 条目已收"大白话指挥 AI 剪辑 + 爆款反向改编"角度，本条为不同角度（复刻方案 + Backlot + 开源素材），星数同步刷新 82,591→85,770。
+
+**适用场景**：做短视频、产品宣传片、AI 漫剧，或想搭自己的视频内容生产线的人。
+
+**怎么用它搞钱**：接「AI 视频生产线搭建」——按 OpenMontage 工作流帮客户把"选题→脚本→素材→剪辑→合成"跑通，按项目收费；或用复刻方案功能给客户做爆款改编选题服务。
+
+**来源**：[@locomeonn 原帖](https://x.com/locomeonn/status/2129455540187119791)（2026-12-06 13:58，经 fxtwitter API 核验）· 仓库 [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · ⭐85,770 · AGPL-3.0 · 最近推送 2026-12-01（GitHub API 核验）
+
+### Claude Code STYLE 文件：不用视频模型，100 条无脸 Shorts 同一个画风（@swordBluesy，编译 Ahmed Maker DEV 教程）
+
+**核心提炼**
+- 解决什么问题：想做无脸 YouTube Shorts，却怕做出一堆 AI 垃圾味的视频——关键不是更好的视频模型，而是一份 Claude Code 每集都重读的"风格文件"：作者演示的 33 秒样片里有 24 种动画风格，全部由 Claude Code 写代码渲染，用了 0 个视频模型。
+- 核心用法（8 步）：1) 选一个能做 100 集的角度：不要直接选"GTA 6"，先选它里面的一个角度（彩蛋、地图冷知识、剧情和人物、每个任务里"你漏掉的东西"），动手前先写 10 个选题，写不到 10 个说明角度太小；每天早上看 X 的新闻和探索页，玩家每找到一个新彩蛋，就是一集新内容；2) 把脚本写成 Short，不写成作文：30 秒的 Short 大约 70 到 80 个词，结构是 0 到 2 秒放钩子（第 0 帧画面上就要有）、2 到 25 秒放 3 到 5 个节拍（每拍一个事实）、最后 3 秒给一个回报或一个问题；铁律：每个节拍都要有画面，想不出画面就删掉；3) 选一种画风，从此不换：真频道有固定的样子，看一帧就知道是谁的视频；原文给三种参考：漫画分镜（适合动作内容）、体素小人（适合地图和城市类）、浮世绘（想要同赛道没人用的样子就选它）；4) 写风格文件 STYLE 文件："做得电影感一点"只是感觉，Claude Code 每次猜得都不同；原文展示的"涂鸦电影"风格文件写得有多具体：笔线在 1080p 下 4 到 7 像素，画两遍（一遍粗一遍细），纸色 F4EEDF、墨色 232734、珊瑚色 F0645A，每个镜头只有一盏光，禁止干净的矢量边、角色上的渐变、模糊、3D、空白纸面；5) 让 Claude Code 用代码渲染：不用视频模型，Claude Code 把动画写成代码（形状、角色、镜头运动、字幕），再渲染成 mp4；渲染步骤会先跑代码检查、版面检查、渲染、死帧检查，全部通过才写出 mp4；6) 再来一遍，用观众的眼光挑错：渲染完让第二遍检查像挑剔的观众那样看一遍，带时间戳写出每个问题（原文一次真实构建第一次只得 10 分/满分 20：0 秒没有文字、7 秒标签被截成"IT PASSE"、17 到 18 秒同一个姿势停了 2 秒）；每个问题记进"教训文件"，同一个问题出现两次，就把规则搬进风格文件；7) 每集保持同一个样子：同一份风格文件、同一个旁白角色、同样的颜色、同样的字幕字体，只换脚本；8) 发 Short，并且多发：能的话每天一条，先发 YouTube Shorts，同一个文件再发 TikTok 和 Reels；标题就是钩子；热度过了就换下一个大游戏，风格是你的、话题只是在换。
+- 什么时候用 / 常见坑：原文为开发者 Ahmed Maker 2026-12-01 发在 DEV 社区的英文教程（12-03 有编辑），以 GTA 6 为例；作者是 ReelStyles 创始人，文末卖自己的风格文件库（10 套免费，单套 9 美元，任选 5 套 29 美元，全部 140 套一次性 79 美元，团队版 199 美元，14 天可退款），不买也能做；原文明确提醒：不要搬运 Rockstar 的画面（不是原创内容、最快吃版权警告），也不要画 Rockstar 的角色或标志，用自己的角色当旁白；播放和涨粉数据作者没有给出，不要期待保证结果。
+
+**适用场景**：想做无脸 Shorts/竖屏频道、又不想每集换画风的人；想把"审美"写成规则、批量出同风格短视频的创作者。
+
+**怎么用它搞钱**：接「无脸频道冷启动代做」——按"角度 + STYLE 文件 + 批量渲染"打包报价；或把调好的 STYLE 文件做成风格模板包卖给同赛道账号。
+
+**来源**：[@swordBluesy 原帖](https://x.com/swordBluesy/status/2129458221328855474)（2026-12-06 14:09，经 fxtwitter API 核验；编译自 Ahmed Maker DEV 教程）
+
+### Editkin：给 Claude 配了个剪辑师，直接动剪辑时间线（@sunwkqq）
+
+**核心提炼**
+- 解决什么问题：能剪视频的工具 Editkin——不只是生成视频，还能直接动剪辑时间线，粗剪、删停顿、加转场、语音识别、字幕生成都能自己来。
+- 核心用法（3 点）：1) 直接把项目丢给 Claude，让它检查 MCP 兼容性、帮你配好自动剪辑工作流；2) 素材留在自己电脑，时间线还能手动改；3) 免费商用（作者称，未独立核验许可细节）。
+- 什么时候用 / 常见坑：仓库 Hao0321/Editkin 1,085★ GPL-3.0，最近推送 2026-12-05（GitHub API 核验）；同作者 video-autopilot-kit 已注明 retired、改用 Editkin，该仓已在库内相关条目提及；原帖为短帖推荐，未附实测成片，功能以作者转述为准。
+
+**适用场景**：用 Claude/Claude Code 剪视频、想让 AI 直接动时间线又保留手动修改权的人。
+
+**怎么用它搞钱**：接「Claude + Editkin 自动剪辑代工」——按"丢项目→配工作流→出粗剪"报价；或把 Editkin 接法做成 Claude 用户剪辑课。
+
+**来源**：[@sunwkqq 原帖](https://x.com/sunwkqq/status/2129468888631202039)（2026-12-06 14:52，经 fxtwitter API 核验）· 仓库 [Hao0321/Editkin](https://github.com/Hao0321/Editkin) · ⭐1,085 · GPL-3.0 · 最近推送 2026-12-05（GitHub API 核验）
+
+### Jerry Banfield 长视频→Shorts 八步流：Gemini 选片 + Codex 剪 + Repurpose 自动分发（@swordBluesy，编译 Jerry Banfield 教程）
+
+**核心提炼**
+- 解决什么问题：长视频只拍一条，却要手动剪十几条短视频发五个平台——YouTuber Jerry Banfield 的做法是：剪短视频最该用的不是剪辑软件，而是 Gemini（能真的看、真的听，所以挑出来的片段好得多），再由 Codex 剪、Repurpose 自动分发，全程不用买任何剪辑订阅，只靠 Gemini、ChatGPT Codex 和 Claude。
+- 核心用法（8 步）：1) 想法和背景用 ChatGPT：先想一堆视频点子，让 ChatGPT 做一张缩略图用的背景，绿幕把自己的脸放在上面，每条视频背景都不一样；拍的时候不剪辑，对着镜头直接讲；2) 把视频丢给 Claude，拿到发布素材：转成文字稿，写出 YouTube 要用的标题建议、描述、章节和标签，再把这条视频写成网站上的一篇文章，还会截取视频第一帧当缩略图；标题再丢给 Gemini 和 ChatGPT，看有没有更好的写法；3) 先发 YouTube，再发 X：发布顺序是先 YouTube，之后同一条长视频再发到 X，长视频在 X 上能带来免费的自然曝光；4) 让 Gemini 去看已经发布的视频：这是最关键的一步，输出精确的时间戳、片段标题和想法；比只读文字稿的工具挑得准，又不怎么消耗用量（视频已经在 YouTube 上了）；作者不用 OpusClip 这类剪辑工具，原因之一是它们按分钟数收费，而他一天要拍大约 80 分钟内容；真实例子：给 Gemini 看一场 4 小时的《帝国时代 2》直播，从头看到尾，最后变成 12 条 Shorts；5) 把 Gemini 的结果交给 Codex 剪：Gemini 输出 JSON 文件，丢进 ChatGPT 的 Codex，用电脑上的原始视频文件来剪，画质更高，还能把画面重新排成竖屏；用 ChatGPT 剪是为了省 Claude 的用量（Claude 用量要留给做网站和游戏）；片段短的约 8 秒，长的约 50 秒；6) 自己过一遍，然后拖进文件夹：每条 Short 快速看一眼，大部分留下，不好的直接删；把留下的文件拖进 Repurpose.io 对应的文件夹（作者放在 Google Drive 同步的文件夹里），约 30 分钟内 Repurpose 就会把它加进发布队列，自动发到 TikTok、Facebook Reels、Instagram 和 YouTube Shorts；7) 所有账号都指回主页：所有简介里写上自己是 YouTuber，网站链接放在每个地方，网站第一屏就是 YouTube 频道，目的是让刷到短视频的人先去看长视频、再去网站买东西；8) 一条长视频还能剪成课程：把已发布的长视频交给 Claude 或 ChatGPT 剪成去掉广告和重复的在线课程（12 月 3 日的文章里，128 条已拍视频交给 Codex，一次得到 43 节课，约占整门课的一半）。
+- 什么时候用 / 常见坑：作者自报数字（未独立核验）：靠这套流程一年内发了 1,436 条视频，三个 AI 订阅合计每月 400 美元；帖子每天大约展示 5 万到 10 万次（作者自估），结果很随机，有的视频只有 10 次观看，有的上千次，至今没有一条 Short 破 10 万观看；作者做的是真人出镜视频、视频本身是自己拍的，不是搬运；文末他在推荐自己的 AI 课程和一对一通话，只学方法即可；浏览器报告所称"30 万订阅"在 API 原文未见，不采用。
+
+**适用场景**：拍长视频（访谈/直播/教程）、想顺手把一条长片变成一批 Shorts 分发到多平台的创作者。
+
+**怎么用它搞钱**：接「长视频切片分发代运营」——按"Gemini 选片 + Codex 剪 + 四平台分发"打包按月收费；或把这套分工做成"一条长视频变 12 条 Shorts"的标准化服务。
+
+**来源**：[@swordBluesy 原帖](https://x.com/swordBluesy/status/2129470070451589596)（2026-12-06 14:56，经 fxtwitter API 核验；编译自 Jerry Banfield 2026-12-02 英文视频教程）
+
 ## 相关分类
 
 - 总索引：[x-viral-video-skills](https://github.com/kkone1238899/x-viral-video-skills) —— 13 个分类导航
@@ -1908,3 +1999,4 @@
 - 2026-11-23：午档新增 10 条（X 10 条：APOB × Seedance 2.5 三十秒连续故事工作流（Article 全文直读） / ChatGPT + CapCut 口播剪辑 / raea 代码驱动本地 GPU 渲染 / browser-use/video-use Agent 按日常语言剪出 MP4 / ChatCut 拆片 + 字幕 A/B 对照教程（Article 全文直读） / Linnea 代码视频人工微调闭环 / 自动剪辑留存白判断原则 / 三 AI 分工 + 人工抠帧边界 / DaVinci Resolve 渲染脚本自动化（边界） / ChatGPT 六步零剪辑基础工作流；12 帖正文与时间戳均经 fxtwitter API 逐条直读核验（@Eileeness160708 与 @apob_ai 所链 Article 全文分别经 fxtwitter API 与 live browser 直读）；浏览器报告偏差已按原文纠正（@apob_ai 钩子帧与参考表提示词实为鱼形糕点生存故事、非书桌整理，浏览器版“近 50% 返工”“最弱画面标为新原点”原文未见不采用；@Eileeness160708 分镜时间码以 Article 原文 0.00–3.12/3.12–5.00/5.00–12.00/12.00–14.56/14.56–18.00 为准，2.08 秒核查点为字幕位置对照非“声音比动作先 0.1 秒”；@shenxiankk “多智能体并行做动画、生成 EDL”为评论区说法、原帖正文未写不采用；@GtfCyres 本帖仅第 5 步，其余步骤为同串标题）；去重：@xqliu AutoClip 与流水线库 zhouxiaoka/autoclip 条目同产品不重复计（该仓当日 API 核验 ⭐13,789 MIT，较 11-16 的 10,518 上涨）；剔除：@swordBluesy Gemini 一句话生成视频（生成侧、类目漂移）；仓库星数与许可经 GitHub API 核验（shinyobjectz/raea ⭐4,460 FSL-1.1 非开源许可、browser-use/video-use ⭐31,465 MIT、emircesur/Linnea ⭐79 MIT）；8 组关键词×Latest，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 15:05，之后新帖不在本次范围；commit：b965bb19)
 - 2026-11-23：晚档新增 7 条（X 7 条：Codex 剪视频省 token 2 分钟片 10%→3% / AI 商业广告片全流程 5 步（Article 全文直读） / 免费 AI 创作工作流 10 步工具栈 / 7 个 Claude 提示词之第 7 条每周视频生产系统 / WorkBuddy 模板剪辑实测：口播 33 积分/54 分钟、文章转视频 1.7 小时（Article 全文直读） / 自动剪辑验收标准：可继续编辑的工程 / OpenScreen 录屏删字幕句子剪画面；7 帖正文与时间戳均经 fxtwitter API 逐条直读核验（@Gablego 与 @Miracleeliu 两篇 Article 全文直读）；浏览器报告偏差已按 API 原文纠正（@awangev8 的 ffprobe/faster-whisper/edge-tts 模型分工表在 API 原文未见不采用，以原文 4 步 skill 流程 + 3 个省额度技巧 + 模型分工表为准；@HeyThani 视频时长为 48 秒非 41 秒）；去重：@tantanyuli Concat 与 @Manorgw OpenMontage 库内已有不重复计（Concat 帖称 1.1K★ 与 API 核验 19,765★ 不符，以 API 为准）；@wherecall1 与 @lunacansay 的 autoclip 与流水线库同产品不重复计（该仓当日 API 核验 ⭐14,115 MIT，较午档 13,789 上涨）；剔除：@Aygramm_ Pollo MCP（付费合作、正文未展开步骤、方法只在视频里）；@yyw2026 loudnorm -16 LUFS（单句技巧、ffmpeg 命令正文未贴出）；@arito_si Pixels 4.0 YouTube 出海指南（运营漂移，剪辑仅一句话）；@HeyThani 14 仓剪辑合集（仅点名 5 个、无仓库链接，Video Use 与 Auto Editor 库内已有，Claude Eyes/Take One/DaVinci Resolve MCP 无法从帖子确认具体仓库）；仓库星数与许可经 GitHub API 核验（getopenscreen/openscreen ⭐7,883 MIT；jub0t/Concat ⭐19,765 AGPL-3.0、较 11-10 的 16,192 上涨；OpenMontageInc/OpenMontage ⭐82,591 AGPL-3.0、较早档 82,418 上涨；zhouxiaoka/autoclip ⭐14,115 MIT）；另刷新库内 Concat 与 OpenMontage 两条目星数；10 组关键词×Latest，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 21:17，之后新帖不在本次范围；commit：f4ddc6a）
 - 2026-12-06：早档新增 16 条（X 5 条：X 站内剪辑工具 + Grok Bot 批量剪辑 + 1 长 N 切片（@Hamburgerai，边界） / 豆包工作 + 剪映大测评 5 项实测（@alin_zone） / Gemini 4 三剪法：Editroom + Vibe Motion + 数字人口播（@leaf_sanren，@AYi_AInotes 转述补充并入） / AI Agent + 4 Skill 视频工作流（@I_am_oil_oil） / Gemini 4 自动剪辑 8 段提示词（@0xluffy_eth）；GitHub 11 个项目：YouTube AI 剪辑系统 Windows 版（palash-alt） / 金尘马 AI 视频剪辑 / 纯 Bash 剪辑 skill / Motion Video Director / Editroom / SeeCut / vibe-motion skills / 半调纸拼贴 B-roll / oil-oil 视频粗剪 + 字幕 + 录屏剪辑 skill；5 帖正文与时间戳均经 fxtwitter API 核验（@leaf_sanren 与 @0xluffy_eth 两篇 Article 全文已读，@Hamburgerai Article 全文已读；@YikunChen1983 转述帖无方法不单独计，jinchenma 仓已入 GitHub 表）；去重：@leaf_sanren 11-30 教程与 12-03 创意总监库同作者帖不同内容不重复；GitHub 文档关键词 `ai video editing` / `auto edit video` 均已跑（后者仅已入库 gabuldev），补充关键词 `video editing skill` 命中 4 个新仓；X 浏览器端真人验证仍在（12-06 约 08:56 打开 X 即重定向至 x.com/account/access，需手机扫码，按红线立即停手，未刷新/绕过/扫码/互动；12-04 午/晚、12-05 早/午/晚五档同状）；补救 Google 搜索 8 组＋fxtwitter 逐条直读；未查完如实注明：X Latest 时间线未能直接翻阅（Google 索引有延迟，未收录的新帖可能遗漏）、评论区推荐与引用链未系统翻阅、视频类帖子口播未转录、图片内提示词未展开、@leaf_sanren Article 第 5 节为图片未逐字展开；老条目星数刷新 20 个：FireRed-OpenStoryline 3659→3791、claude-remotion-skill 908→1585、akari-video 213→215、ai-video-editing-skill 178→193、YouTube-AI-Video-Editing-System 132→179、AIEV 156→165、oh-my-cassette 216→217、OpenCut 66→77、open-edits 61→76、favstash 62→134、eva-video-style 49→114、auto-edit-video 120→128、AIEVv2 138→149、auto-edit-workspace 67→96、chatgpt-video-editing-skills 616→648、video-editing-skill 209→219、cutcraft 53→55、heditor 113→124、vertical-video-editing-skills 69→78、video-shotcraft 18190→25131；暂缓：oil-oil/oil-media-skills 19★ 未达收录线、heygen-com/hyperframes-launches 750★ 为发布片源码参考非工具不入表；覆盖至约 09:10，之后新帖不在本次范围；commit：cf601247）
+- 2026-12-06：午档新增 7 条（X 7 条：Muse + Claude + muse-ugc-skills UGC 广告 4 步（@x_sanjin） / Concat 工作流对照：ffmpeg 总装 + 剪映收尾→Agent 接管时间线（@Felix__Duan，GitHub 表已有，不重复建表） / AutoClip v1.6.8 三硬伤 + 落地解法（@ssh2one） / OpenMontage 复刻方案 + Backlot 逐环节审核（@locomeonn，与库内 11-10 @Chenfacai0 条目不同角度） / Claude Code STYLE 文件无脸 Shorts（@swordBluesy，编译 Ahmed Maker） / Editkin 给 Claude 配剪辑师（@sunwkqq） / Jerry Banfield 长视频→Shorts 八步流（@swordBluesy）；GitHub 0 个——按规则 GitHub 搜索一天一次、早档已做；7 帖正文与时间戳均经 fxtwitter API 逐条直读核验；浏览器报告多处偏差已按 API 原文纠正（@swordBluesy Banfield 帖"30 万订阅"原文未见不采用、以作者自报 1,436 条/年 + 三订阅 $400/月 + 无 Short 破 10 万观看为准，8 步以原文为准；@ssh2one 三硬伤以原文安装坑/算力坑/预期坑为准，浏览器版 large-v3/hotword_boost 1.0→0.3/关高光提取原文未见不采用；@RealMarvelX 16 仓清单以原文 5 阶段为准，浏览器版 scene-graph-builder/manim/Maya/openai-cookbook 等仓名原文未见）；去重：@Felix__Duan Concat 与库内 GitHub 表同仓只补 X 角度；@locomeonn OpenMontage 与库内 11-10 条目同仓不同角度；@Felix__Duan rea-video 与库内两条同仓条目（@KOF97AI 11-10、@laowangbabababa 11-09）同角度不重复计，留待拉片档；@RealMarvelX 16 仓全流程流水线为流水线类目，留待流水线档；剔除：@chenhai74501114 仅观点无方法、@Qitiankeaiduola 盘点帖 5 项均为早档已收内容无新方法细节（仅新增金尘马视频抖音 10 万播放一则转述，未核验）；X 本档可直接访问，未遇真人验证（自 12-04 起连续五档被验证拦截后首次恢复，12-06 约 15:00 实测站内搜索 Latest 正常）；6 组关键词×Latest＋5 位作者时间线抽查，登录态正常、全程只读无互动；未查完如实注明：X 站内搜索不稳定（同一查询两次加载结果不一致）、09:10—12:00 时段主要靠 Latest 首屏覆盖未深翻页、低热度新帖可能遗漏、「口播剪辑」「字幕 剪辑」「Gemini 剪辑」「Editroom」「CapCut AI」「jump cut AI」「caption automation」「video editing workflow」未作为独立词组单独跑、视频类帖子口播未转录；老条目星数刷新 2 个：OpenMontage 82,591→85,770、Concat 19,765→24,927；覆盖至约 15:05，之后新帖不在本次范围；commit：待补正）
