@@ -47,7 +47,7 @@
 
 **怎么用它搞钱**：接短视频代运营/批量带货视频单——一次建好 Skill，多客户复用。
 
-**来源**：[FireRedTeam/FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) · ⭐3659 · 更新于 2026-07-31
+**来源**：[FireRedTeam/FireRed-OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) · ⭐3791 · 更新于 2026-12-05
 
 ### X-Cut
 
@@ -86,7 +86,7 @@
 
 **怎么用它搞钱**：知识付费账号的视觉代工（同风格批量套剪），或把调好的 skill 卖给同行。
 
-**来源**：[haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) · ⭐908 · MIT · 最近推送 2026-08-12（2026-10-28 经 GitHub API 刷新；本档 @Manojkumar2257 同项目推荐帖去重，不另立条目）
+**来源**：[haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) · ⭐1585 · MIT · 最近推送 2026-12-06（2026-10-28 经 GitHub API 刷新；本档 @Manojkumar2257 同项目推荐帖去重，不另立条目）
 
 ### akari-video
 
@@ -99,7 +99,7 @@
 
 **怎么用它搞钱**：短视频代运营的"剪辑外包"——接素材量大的客户，用 agent 批量消化。
 
-**来源**：[AkariLabs/akari-video](https://github.com/AkariLabs/akari-video) · ⭐213 · 更新于 2026-10-14
+**来源**：[AkariLabs/akari-video](https://github.com/AkariLabs/akari-video) · ⭐215 · 更新于 2026-11-25
 
 ### ai-video-editing-skill（Vlog Auto Edit）
 
@@ -112,7 +112,7 @@
 
 **怎么用它搞钱**：旅行博主 / 本地探店账号的剪辑代工，按条收费。
 
-**来源**：[znyupup/ai-video-editing-skill](https://github.com/znyupup/ai-video-editing-skill) · ⭐178 · 更新于 2026-10-12
+**来源**：[znyupup/ai-video-editing-skill](https://github.com/znyupup/ai-video-editing-skill) · ⭐193 · 更新于 2026-12-05
 
 ### AIEV
 
@@ -125,7 +125,7 @@
 
 **怎么用它搞钱**：品牌宣传片 / 课程片的剪辑外包——品牌 kit 一次调好，多客户复用。
 
-**来源**：[notivn/AIEV](https://github.com/notivn/AIEV) · ⭐156 · 更新于 2026-10-14
+**来源**：[notivn/AIEV](https://github.com/notivn/AIEV) · ⭐165 · 更新于 2026-12-01
 
 ### oh-my-cassette
 
@@ -138,7 +138,7 @@
 
 **怎么用它搞钱**：接"素材→成片"代剪辑单，或给团队搭剪辑 MCP 收服务费。
 
-**来源**：[Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) · ⭐216 · 更新于 2026-10-12
+**来源**：[Cassette-Editor/oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) · ⭐217 · 更新于 2026-12-03
 
 ### OpenCut（Premiere Pro 版）
 
@@ -151,7 +151,7 @@
 
 **怎么用它搞钱**：口播博主的"粗剪外包"——接长素材，自动化粗剪 + 人工精修两段收费。
 
-**来源**：[SysAdminDoc/OpenCut](https://github.com/SysAdminDoc/OpenCut) · ⭐66 · 更新于 2026-10-14
+**来源**：[SysAdminDoc/OpenCut](https://github.com/SysAdminDoc/OpenCut) · ⭐77 · 更新于 2026-11-30
 
 ### cutcraft
 
@@ -164,7 +164,7 @@
 
 **怎么用它搞钱**：短视频代运营——同一工作流批量套不同客户素材。
 
-**来源**：[chang416/cutcraft](https://github.com/chang416/cutcraft) · ⭐53 · 更新于 2026-09-17
+**来源**：[chang416/cutcraft](https://github.com/chang416/cutcraft) · ⭐55 · 更新于 2026-12-03
 
 ### open-edits
 
@@ -177,7 +177,7 @@
 
 **怎么用它搞钱**：口播账号的"剪辑升级"服务——同一个人设，多风格动画套剪。
 
-**来源**：[kevinbadi/open-edits](https://github.com/kevinbadi/open-edits) · ⭐61 · 更新于 2026-10-14
+**来源**：[kevinbadi/open-edits](https://github.com/kevinbadi/open-edits) · ⭐76 · 更新于 2026-12-05
 
 ### favstash-ai-video-editing-skills
 
@@ -190,7 +190,7 @@
 
 **怎么用它搞钱**：短视频矩阵代运营——一套 agent 流程管多个账号。
 
-**来源**：[alisadiq-ai/favstash-ai-video-editing-skills](https://github.com/alisadiq-ai/favstash-ai-video-editing-skills) · ⭐62 · 更新于 2026-10-14
+**来源**：[alisadiq-ai/favstash-ai-video-editing-skills](https://github.com/alisadiq-ai/favstash-ai-video-editing-skills) · ⭐134 · 更新于 2026-12-05
 
 ### @zhu185178：Opus 5.5 当导演跑通 AI 短剧（挑片与可追溯流程）
 
@@ -401,7 +401,7 @@
 
 **怎么用它搞钱**：接 YouTube 口播代剪辑/频道代运营——同一套工作流换客户复用；或把"提词器 + 候选剪辑 + 编辑交接"做成剪辑服务包。
 
-**来源**：[sirioberati/YouTube-AI-Video-Editing-System](https://github.com/sirioberati/YouTube-AI-Video-Editing-System) · ⭐132 · MIT · 最近推送 2026-10-21（GitHub API 核验）
+**来源**：[sirioberati/YouTube-AI-Video-Editing-System](https://github.com/sirioberati/YouTube-AI-Video-Editing-System) · ⭐179 · MIT · 最近推送 2026-12-05（GitHub API 核验）
 
 ### LiveEdit：Gemini 驱动的全栈 AI 视频编辑应用
 
@@ -1196,7 +1196,7 @@
 
 **怎么用它搞钱**：口播账号的视觉代工——同一模板套多期，按条收费；或把调好的模板组合卖给同行。
 
-**来源**：[RoverEva/eva-video-style](https://github.com/RoverEva/eva-video-style) · ⭐49 · MIT · 最近推送 2026-11-09（GitHub API 核验，README 已读）
+**来源**：[RoverEva/eva-video-style](https://github.com/RoverEva/eva-video-style) · ⭐114 · MIT · 最近推送 2026-12-03（GitHub API 核验，README 已读）
 
 ### auto-edit-video
 
@@ -1209,7 +1209,7 @@
 
 **怎么用它搞钱**：接"长视频精剪 + Shorts 切片 + 发布"代工单，按条收费；或把留存复盘做成频道增长咨询。
 
-**来源**：[gabuldev/auto-edit-video](https://github.com/gabuldev/auto-edit-video) · ⭐120 · 暂无 LICENSE（商用前需确认授权）· 最近推送 2026-11-03（GitHub API 核验，README 已读）
+**来源**：[gabuldev/auto-edit-video](https://github.com/gabuldev/auto-edit-video) · ⭐128 · 暂无 LICENSE（商用前需确认授权）· 最近推送 2026-12-04（GitHub API 核验，README 已读）
 
 ### AIEVv2
 
@@ -1222,7 +1222,7 @@
 
 **怎么用它搞钱**：品牌宣传片/课程片的"AI 粗剪 + 人工精修 + 多语言翻版"打包服务，按条收费；或把翻译配音做成出海内容代工。
 
-**来源**：[notivn/AIEVv2](https://github.com/notivn/AIEVv2) · ⭐138 · MIT · 最近推送 2026-11-04（GitHub API 核验，README 已读；与库内 AIEV 同作者 v2 重写版）
+**来源**：[notivn/AIEVv2](https://github.com/notivn/AIEVv2) · ⭐149 · MIT · 最近推送 2026-11-30（GitHub API 核验，README 已读；与库内 AIEV 同作者 v2 重写版）
 
 ### ChatGPT 剪短影音 Skills
 
@@ -1235,7 +1235,7 @@
 
 **怎么用它搞钱**：接"AI 剪辑环境搭建 + 短影音代剪"单——先帮客户把环境与验收流程跑通，再按条收代剪费。
 
-**来源**：[Jaycheng1103/chatgpt-video-editing-skills](https://github.com/Jaycheng1103/chatgpt-video-editing-skills) · ⭐616 · MIT · 最近推送 2026-07-26（GitHub API 核验，README 已读）
+**来源**：[Jaycheng1103/chatgpt-video-editing-skills](https://github.com/Jaycheng1103/chatgpt-video-editing-skills) · ⭐648 · MIT · 最近推送 2026-12-05（GitHub API 核验，README 已读）
 
 ### video-editing-skill
 
@@ -1248,7 +1248,7 @@
 
 **怎么用它搞钱**：接中文口播账号的"素材堆→发布包"代工单，按条或按月收费；或把这套质检 gate 做成剪辑交付的验收标准卖给同行。
 
-**来源**：[maxazure/video-editing-skill](https://github.com/maxazure/video-editing-skill) · ⭐209 · 暂无 LICENSE（商用前需确认授权）· 最近推送 2026-10-18（GitHub API 核验，README 已读）
+**来源**：[maxazure/video-editing-skill](https://github.com/maxazure/video-editing-skill) · ⭐219 · 暂无 LICENSE（商用前需确认授权）· 最近推送 2026-11-29（GitHub API 核验，README 已读）
 
 ### heditor
 
@@ -1261,7 +1261,7 @@
 
 **怎么用它搞钱**：接"访谈/课程精剪 + 视觉包装"代工单，按条收费；或把调好的风格做成自家频道的固定视觉语言卖课。
 
-**来源**：[pycodebr/heditor](https://github.com/pycodebr/heditor) · ⭐113 · README 标注 MIT（仓库含 LICENSE 文件，GitHub API 未识别许可类型）· 最近推送 2026-11-04（GitHub API 核验，README 已读）
+**来源**：[pycodebr/heditor](https://github.com/pycodebr/heditor) · ⭐124 · README 标注 MIT（仓库含 LICENSE 文件，GitHub API 未识别许可类型）· 最近推送 2026-12-05（GitHub API 核验，README 已读）
 
 ### vertical-video-editing-skills
 
@@ -1274,7 +1274,7 @@
 
 **怎么用它搞钱**：竖屏短视频代剪辑——"钩子语法 + 0.2 秒级剪辑 + 渲染验收 gate"是谈单证据，按条或按月收费。
 
-**来源**：[nopefallacy/vertical-video-editing-skills](https://github.com/nopefallacy/vertical-video-editing-skills) · ⭐69 · MIT · 最近推送 2026-06-21（GitHub API 核验，README 已读）
+**来源**：[nopefallacy/vertical-video-editing-skills](https://github.com/nopefallacy/vertical-video-editing-skills) · ⭐78 · MIT · 最近推送 2026-12-05（GitHub API 核验，README 已读）
 
 ### video-shotcraft
 
@@ -1286,7 +1286,7 @@
 
 **怎么用它搞钱**：接产品宣传片代制作——按镜头卡出片，按条收费；或把调好的镜头组合做成自家产品的固定宣传模板。
 
-**来源**：[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) · ⭐18190 · Apache-2.0 · 最近推送 2026-11-09（GitHub API 核验，README 已读；经 @Jarvist719 与 @liyuuuing 帖引入）
+**来源**：[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) · ⭐25131 · Apache-2.0 · 最近推送 2026-12-06（GitHub API 核验，README 已读；经 @Jarvist719 与 @liyuuuing 帖引入）
 
 ### Concat
 
@@ -1440,7 +1440,7 @@
 
 **怎么用它搞钱**：接"口播剪辑代工"——按"剪乾淨→成片"打包按条收费；或把调好的规则模板做成客户专属风格包，按月维护。
 
-**来源**：[dean9703111/auto-edit-workspace](https://github.com/dean9703111/auto-edit-workspace) · ⭐67 · MIT · 最近推送 2026-11-22（GitHub API 核验，README 已读）
+**来源**：[dean9703111/auto-edit-workspace](https://github.com/dean9703111/auto-edit-workspace) · ⭐96 · MIT · 最近推送 2026-12-05（GitHub API 核验，README 已读）
 
 ### APOB × Seedance 2.5：30 秒一镜到底病毒短片工作流（@apob_ai）
 
@@ -1663,6 +1663,214 @@
 
 **来源**：[@octopusaia 原帖](https://x.com/octopusaia/status/2124835605536297134)（2026-11-23 20:01，经 fxtwitter API 核验）· 仓库 [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) · ⭐7,883 · MIT · 最近推送 2026-11-23（GitHub API 核验）
 
+### X 站内剪辑工具 + Grok Bot 批量剪辑 +「1 长 + N 切片」工作流（@Hamburgerai，边界）
+
+**核心提炼**
+- 解决什么问题：X 在推视频但不知道站内工具怎么用、切片怎么做才合规、批量剪辑怎么提效——一篇把官方时间线、站内工具、切片规则、Grok Bot 批量流、「1 长 + N 切片」工作流拼在一起的实操地图。
+- 核心用法（5 步）：1) 格式先定 9:16 竖屏 + 烧字幕：官方口径是带视频帖子触达/互动为普通帖 5 倍，竖屏吃满 50% 可见度才进 OCR 有效曝光；静音浏览是默认场景，前 3 秒没字幕留不住人；2) 站内工具全家桶：Media Editor 分段录制/绿幕/自动字幕 + Grok 纠错翻译、Layout 横屏一键转竖屏（Fill/Fade/Stack 三版式）、React with Video、单帖最多 20 图/视频横滑；3) Clipping 切片硬规则：原片须预录 ≥2 分钟、切片 5–60 秒、单条不超原片 30%（2 分钟原片最多切 36 秒，想切满 60 秒原片须 ≥3 分 20 秒），切片自带 Clip from 回链与时间戳，双边进 OCR 分钱，搬运重传判非原创；4) Grok Bot 批量剪辑 6 步（转述 @Ethan_Ng_13 实测）：先喂全量上下文（历史成片/对标/数据/脚本/文风）→ 拆爆款钩子进 Notion/Doc → 当脚本教练挑刺不代笔 → 云端并行批量剪（Remotion 程序化剪辑、Cursor 做复杂动效，也支持 CapCut/DaVinci/Premiere），作者称 10 条约 2 小时出片（手工 1 条约 2 小时，作者宣称未独立核验）→ 流失点数据复盘 → 4 平台同步分发；5) 落地打法「1 长 + N 切片 + 热点第一小时」：每周 1 条 ≥2 分钟原生长视频（想切满 60 秒做到 3 分 20 秒以上）、发帖写时间戳、字幕烧进画面、留 3–5 句金句；自己先切 20 秒左右切片（60 秒只是上限）、从高潮起切、Layout 转竖屏、3–5 条错峰发；大热点第一小时用 20 秒竖屏快评或 React with Video 切入。
+- 什么时候用 / 常见坑：X 视频运营 + 站内剪辑/切片时用；「5 倍触达」是平台均值非小号保底；上传规格以帮助中心最新口径为准（免费账号 140 秒；Premium 网页/iOS 最长 4 小时，≤2 小时 1080p、2–4 小时 720p、均 ≤16GB；Premium Android 仅 10 分钟）；4K 上传截至 11 月底无官方公告；切片暂不能关别人切你的视频、原作者删片则切片同步消失、切片不支持二次加文字叠层或换音频；Video Kickstart 为邀请制试点（9:16、3 分钟内、本人原创无水印，30 天内 15 个不同日期发满 15 条，切别人的 Clip 不计入）。
+
+**适用场景**：想在 X 上发视频、吃原创分成（OCR）与 Video Kickstart 奖励的创作者；想把一条长片拆成多条竖屏切片分发的账号。
+
+**怎么用它搞钱**：接「X 视频代运营」——按「1 长 + N 切片」工作流打包报价（长片 + 切片 + 封面 + 分发）；或把 Grok Bot 批量剪辑流做成「10 条 2 小时出片」的代剪服务。
+
+**来源**：[@Hamburgerai 原帖](https://x.com/Hamburgerai/status/2126662904246395321)（2026-11-28 21:02，经 fxtwitter API 核验；Article 全文已读）
+
+### 豆包工作 + 剪映大测评：对话说一句，剪映自己动手剪口播（@alin_zone）
+
+**核心提炼**
+- 解决什么问题：口播录完才是麻烦的开始：删气口、卡壳、重说、加字幕、想开头——豆包工作接剪映插件后，对话里说一句怎么剪，剪映在电脑上自己动手，实测 2 分 34 秒原片粗剪到 1 分 59 秒、基本不用管，剪完留剪映草稿可继续精修。
+- 核心用法（5 项实测）：1) 接入三步：剪映官网下最新桌面端装好打开一次 → 豆包工作电脑端切「本地电脑」模式 → 对话框插件栏搜「剪映」加上插件，视频路径或工程名发给它、说清怎么剪；2) 粗剪：直接丢视频说一句要处理什么，豆包自己开剪映建工程导素材，删气口/卡壳/重说/口头禅/长停顿，实测 2:34→1:59、切成 26 段，卡壳只留重说的第二遍、说错改口连同改口一起删、「我重新说」前通顺的一段也判断删除；3) 高光开头：让它从整期挑最有观点的一句放最前约 5 秒再接正片（实测挑了结尾句「拉开差距的，不是谁的 AI 更聪明，而是谁能同时指挥更多的 AI」）；4) 加字幕：重点词会变色（实测「工具」两字单独变橙色，字幕没压到 PPT 上的字）；5) 点名改一句：直接告诉它哪一句说错了，剪映整句删掉再按上下文把前后接上；另附口播稿按稿剪也实测有效（「按稿粗剪，稿子里没有的内容都删掉，留一份可编辑草稿」），有稿没稿都能剪得一样干净。
+- 什么时候用 / 常见坑：剪映用户、口播类视频最对味；指令用大白话就行，不用懂剪辑、不用提前准备稿子；字幕要多等一会儿；剪完是剪映多轨草稿（视频/字幕/音乐分轨），可自己换字体调配乐；作者期待的「精剪」档位（收口语多余词、主动提示可能说错的句子）目前还没有。
+
+**适用场景**：用剪映剪口播、做知识/测评类视频的个人创作者；想把粗剪交出去、自己只做精修的人。
+
+**怎么用它搞钱**：接「口播粗剪代工」——按「丢原片→对话下指令→交剪映草稿」报价，突出当天可交付；或把「豆包+剪映」流程做成剪映用户剪辑课。
+
+**来源**：[@alin_zone 原帖](https://x.com/alin_zone/status/2127316658251612397)（2026-11-30 16:19，经 fxtwitter API 核验；Article 全文已读）
+
+### Gemini 4 三剪法：Editroom 自动化剪辑 + Vibe Motion 动效 + 数字人口播（@leaf_sanren）
+
+**核心提炼**
+- 解决什么问题：Gemini 4 Neon 剪视频最难的不是动手，是知道哪里不对——Neon 把「动手」和「看片」放进同一个模型：直接读视频（不像 Claude/Codex 先抽截图再看），动作/节奏/镜头运动/哪句话配哪个画面都理解；三条剪法从去气口、加动效到复刻对标口播全打通，每种附可直接复制的提示词。
+- 核心用法（3 剪法）：1) Editroom 自动化剪辑：免费开源 Mac 剪辑软件（23MB，界面像剪映），自带 40+ MCP 按钮（导素材/上轨/剪切/调位置/加标题/加转场/导出），大白话口述、Antigravity 多光标并行往多轨上拖素材切气口加转场，交回来的是可手动微调的时间线；实测案例：左右对比视频、多轨数字人口播（V1–V4 + A1–A3 七轨，10 光标 19 秒拖完）、生成+剪辑一条龙（生成完进 Editroom 打码排对比配乐录屏）；避坑：转场报错先把每段时长对齐到整数帧、位置参数是比例（0 居中、±0.25 为左右半边中心）、开工前挪走恢复文件夹防空轨道、素材时长比排的多 1 帧会撞车、带声音视频多光标同放会丢音轨（音频单独抽轨）、主轨留白自己拖两下补；2) Vibe Motion 动效流：一句话出 20 种风格动效（22 秒片塞 20 种），画法分 2D 画布/网页元素/3D/着色器（看起来像 3D 的棱镜地球玻璃碎片其实是 2D 画布数学公式算的）；五步：找视觉参考（动效视频或开源仓库）→ 让它做初版 → 看片提修改（字太小/机位呆/一顿一顿最常见）→ 满意存档、换任务先 /clear 清上下文 → 装 vibe-motion sound skill 配音效 BGM；骨架仓库：vibe-motion/skills、hyperframes-launches、video-shotcraft（124 卡/150 动效）、MotionFace；做完先截图自查（文字溢出/撞元素/空白帧/字太小）；3) 数字人网感口播：旧管线 SeeCut 搭了一礼拜只会一种风格；新法直接把对标视频（狗哥 @pyang1235005 商业杂志风）喂给 Neon，它自己拆出规则（3 色板芥末黄/深藏青/暖朱红；吐槽配黄底报纸网点定格感；对比配藏青 VS；章节红底大数字 01；贴纸不挡脸），还读了 gbro-collage-broll skill 的骨架；四步：逐字时间轴精确到毫秒（关键词出口时间，如红章卡在「割」字 4.28 秒）→ 视觉编排表（A-roll 全屏出镜与 B-roll 图文对比截图每 2–3.5 秒交替、不连续超 2 个同类镜头、每切每重音写好音效，先审表再施工）→ 搭工程（HyperFrames 原生视频播放保口型、macOS 人像抠图做黑白小人贴纸）→ 自己看片返工（每镜头截图找毛病，如红章盖眼挪到承诺纸条）；声音自己配（音效 BGM、人声时 BGM 压低、统一响度，零成本）；避坑：卡点卡关键词别卡句首（否则系统性早一拍）、原片别拆成图片再换、截图看不出卡顿终版整条看、复刻太像要换自己颜色和梗。
+- 什么时候用 / 常见坑：Gemini 4 四款里做动效用 Neon（写文案 Carbon 更好，@zjucat7 实测）；全自动模式改文件跑命令不问，只在专用视频文件夹里开、原片先备份；命令行版能看到每一步、适合长任务；额度 Pro 会员两周放开用也没用完，别开 swarm/boost 多开模式；第 5 节「三种剪法怎么选」正文为图片，未逐字展开。
+
+**适用场景**：想用 Gemini 4 + Antigravity 剪口播/动效/数字人口播的创作者；已有对标视频、想复刻其剪辑风格的人。
+
+**怎么用它搞钱**：接「Gemini 4 自动化剪辑代工」——按三剪法报价（Editroom 口播粗剪 / Vibe Motion 动效片 / 对标复刻网感口播）；或把三剪法做成「Neon 剪辑课」卖给剪映/口播用户。
+
+**来源**：[@leaf_sanren 原帖](https://x.com/leaf_sanren/status/2127390179979850070)（2026-11-30 21:11，经 fxtwitter API 核验；Article 全文已读；@AYi_AInotes 12-01 20:41 转述与自回复补充并入同条：Editroom 23MB、40+ MCP 按钮、多光标并行；做口播前先列分镜表、动效尽量卡关键词、终版一定整条看一遍）
+
+### AI Agent + 4 个 Skill 搭的视频工作流：日更 300 期，极限 1 小时一期（@I_am_oil_oil）
+
+**核心提炼**
+- 解决什么问题：边上班/边做产品边日更视频，精力不够：选题、写稿、录屏、剪辑、字幕、封面、分发全是琐碎活——作者用 AI Agent + 4 个 Skill 搭了一条线，200 多期近 300 期日更，极限情况录制到分发 1 小时以内。
+- 核心用法（4 Skill + 剪辑链）：1) 选题 oil-content-plan：不凭空想题，而是拿历史数据跟直觉博弈——先定 5 维打分（受众/标题/开场/干货/独家）+ 一票否决底线 + 往期高低播放案例作参考；每主题只给 2–3 个结构不同的切入角，按同一标准算总分与各平台分（本地 Python 脚本核对加减），按分决定开拍/修改/放弃；拍前打分记表，发布 1–2 天看早期数据判「点进来少还是留不住」，满 7 天去投流商单干扰写回真实数据；每 10 期核对一次规则准还是直觉准，攒够 30 期再小幅改标准，10 期里故意留 1–2 个中等分新选题防越做越窄；2) 写稿 oil-video-script：AI 出初稿（含逐字稿 + 画面演示步骤）→ 自己微信语音口述整理成真稿 → 发回 AI 复盘差异（沉淀表达习惯）；先定稿再补画面（纯口播稿先进提词器，节奏顺了再补画面提示），用 180 多期真实字幕统计句长（25–36 字）与停顿习惯，本地脚本自动拦超长句/书面腔/「不是……而是……」类 AI 套话；3) 录屏与剪辑 Oil Studio + oil-studio-skill：桌面录屏工具把摄像头人像/屏幕/鼠标操作一起录（提词器自己看得到、不录进画面），录完在 Oil Studio 里点「复制工程信息」粘给 Agent，清理重复描述、整理乱段落、加字幕；实测 37 分钟长视频单次对话完成：剪成 24 分钟、186 处停顿收紧、42 处重复口误清理、气口保护，字幕术语自动纠错（作者称 99% 不用手动改）、自动章节进度条；AI 剪 41 分钟（自己手剪通常 1 小时以上），剪辑期间不用守电脑；「AI 修改直接生效」开后，3–4 分钟短视频基本不用看直接导出（习惯 4K 60 帧），长视频只扫一眼音谱波形里停顿较长处；不用 Oil Studio 时另有两个独立 Skill：video-editor（现成视频自动粗剪）与 oil-subtitle（本地字幕生成校对烧录）；4) 封面与分发：oil-cover（从成片截演示画面 + 人像 + 品牌 Logo，一次出 3:4 与 4:3 双比例封面）+ video-publisher（自动传各平台草稿箱、停在发布按钮前等人确认）；另 Oil Slide 按需做 PPT（逐字稿丢给云端 Agent 生成演示文稿，浏览器打开配合录屏）。
+- 什么时候用 / 常见坑：自媒体日更、独立开发者边做产品边做内容时用；4 个 Skill 与 Oil Studio 均开源（oil-oil/oil-media-skills 合集，内含 oil-cover、video-publisher 等；Oil Studio 本体为买断制软件，1 份授权 2 台设备，skill 免费）；字幕 99% 准确为作者实测宣称；AI 剪辑跑 41 分钟是单次实测，非每次都一样。
+
+**适用场景**：想日更又没时间的独立开发者/自媒体；做教程/实操演示类长视频、想把录制剪辑封面分发串成一条线的人。
+
+**怎么用它搞钱**：接「AI 视频工作流搭建」——按这 4 个 Skill 帮客户把「选题→写稿→录剪→封面→分发」跑通，按项目收费；或把 Oil Studio + skill 流程做成「日更视频代运营」按月收费。
+
+**来源**：[@I_am_oil_oil 原帖](https://x.com/I_am_oil_oil/status/2127980466104070621)（2026-12-02 12:17，经 fxtwitter API 核验；Article 全文已读）· 相关仓库见 GitHub 表：oil-oil/oil-studio-skill、oil-oil/video-editor、oil-oil/oil-subtitle
+
+### Gemini 4 自动剪辑全流程：一条口播剪出 3 条短视频（附 8 段提示词）（@0xluffy_eth）
+
+**核心提炼**
+- 解决什么问题：录完 20 分钟口播，最耗时间的是回听、剪口误、删停顿、逐字对字幕——Gemini 4 Neon + Antigravity + 开源剪辑器 Editroom 接在一起，AI 参与从看片到导出的整个过程，8 段提示词从口播粗剪、自动字幕，到一条长视频切出 3 条竖屏短片。
+- 核心用法（8 段）：1) 接好 Editroom：Antigravity 里把 Editroom 接成 MCP 服务器（命令填 /Applications/Editroom.app/Contents/MacOS/Editroom，args --mcp，timeoutSeconds 600），重载后调一次 get_project 确认能读到当前工程；2) 先出剪辑单：把原片导入 Editroom 先别剪，让它取逐字稿（带停顿和时间）+ look_at_media 看画面，出剪辑单表格（时间段｜内容一句话｜保留/删除｜删除原因：口误/重说/停顿/跑题/画面问题），再写 3 句话（主线是什么、哪段最抓人、适不适合挪到开头），等你确认再动手；转写返回 unsupported_language 就去 Editroom 设置里改语音语言；不想装东西也可把视频直接传 Gemini App（会员一次总长 1 小时、免费 5 分钟）只出剪辑单，剪辑单拿到手自己在剪映里照着剪也能省大半回听时间；3) 剪主线：按确认的剪辑单剪口播主线，同一句话只留最后一遍完整流畅的，删口误/口头禅/超 0.6 秒停顿、句间留 0.2 秒气口，取逐字稿带每个词的时间、不在一个词中间下刀，删除合拢空隙不留空白，剪完报原片多长/剪完多长/剪了几刀；先别加字幕和效果；说话快的停顿阈值放 0.8 秒；4) 自动字幕：set_captions 按说话内容自动生成字幕（字号 64、每条尽量短、一行放得下），字幕放画面下方别挡脸，对照原稿逐条校字幕（错字/同音字/专有名词，以实际说的为准），改完列出改了哪些字；5) 剪完自查：每刀前后 get_frame 各截一张，查字幕挡脸/超画面/黑屏空白帧；export 出预览再导回 Editroom 用 get_transcript 重转写对照原稿查缺字截断；问题列成表（时间｜问题｜怎么改），改完再查一遍，没问题再 export 正式版；截图看不出卡顿和声画不同步，终版自己还要从头看一遍；6) 切 3 条竖屏：从剪好的口播挑 3 段能独立成片的内容（每段 30–60 秒、不看前后文能看懂，第一句须有钩子：结论/数字/反常识，没有就往后找别硬凑，3 段不重复），set_marker 标起止点先列时间与第一句给你确认，确认后逐条 set_in_out + add_title（开头 3 秒大字标题 ≤6 字）+ export（shape vertical、range_only 与 wait 均为 true），每条导出后导回 Editroom 用 look_at_media 检查人在画面中间、字幕标题没被裁掉；竖屏从横屏中间裁、标题要短，人偏一边就在第 2 步补一句调 reframe_x 让人居中；7) 存成技能：Antigravity 命令行版输 /learn 把本次纠正整理成规则或技能先给你审，再按固定格式存成「口播粗剪」技能（素材/成片放哪、剪辑顺序：剪辑单→确认→剪主线→加字幕→自查→导出横屏→切竖屏→查竖屏、本次纠正过的所有偏好、每步做完给你看什么），下次一句「用口播粗剪技能，处理原片文件夹里的新视频」就开工；8) 没 Mac 用 FFmpeg：Windows 或低于 macOS 26 的，让它直接用 FFmpeg 剪（先检查 FFmpeg 与 faster-whisper，没有就装好；转出带逐词时间的 transcript.json；按稿删重说口误与超 0.6 秒停顿，把保留片段列成 cuts.json 给你看、等确认；确认后 FFmpeg 拼接、生成 SRT 烧进画面，横屏与 9:16 各一版导出；cuts.json 别省，剪错改一行时间比整条重渲快）；代价是交回来的是成片 MP4、没有时间线可拖。
+- 什么时候用 / 常见坑：Neon 看画面靠抽帧、一段素材一次只看 6–12 帧，快切镜头自己补看一眼（口播影响不大；Vlog/游戏录屏关键几秒让它用 look_at_media 按时间点再看）；全自动同意只在剪辑文件夹里开（改文件跑命令都不问，原片先备份）；档位默认 High（出剪辑单挑毛病动脑子留 High，粗剪加字幕按按钮可调 Medium）；前提：Google AI Pro/Ultra 会员（Antigravity 免费版只能用 Hydrogen，Neon 要 Pro 起）、Apple 芯片 Mac + macOS 26 以上（Editroom 只有 Mac 版，自动转写与字幕要 macOS 26）；Editroom 导出不能指定文件夹，会存到上次导出的位置，正式版导出后顺手移到导出文件夹。
+
+**适用场景**：录口播的个人创作者；想把「回听→剪口误→对字幕→切竖屏」交给 AI、自己只做最后判断的人。
+
+**怎么用它搞钱**：接「口播精剪代工」——按这 8 段提示词报价（粗剪 + 字幕 + 3 条竖屏切片打包按条收费）；或把 8 段提示词存成 skill 卖给口播账号做「剪辑 SOP」。
+
+**来源**：[@0xluffy_eth 原帖](https://x.com/0xluffy_eth/status/2128432251327377788)（2026-12-03 18:12，经 fxtwitter API 核验；Article 全文已读）
+
+### YouTube AI 剪辑系统（Windows 版）：脚本→录制→候选剪辑→动效板→NLE 交接
+
+**核心提炼**
+- 解决什么问题：想做 YouTube 口播/讲解视频，但从写稿、录制、粗剪到动效板、交付 NLE 之间断成几截——Windows + PowerShell 一套系统把「脚本→录制→候选剪辑→动效板→NLE 交接」串成可视化流程，每个决定都落在可读的 Markdown 里，Agent 能读能改。
+- 核心用法（4 步）：1) Windows 10/11 + PowerShell 5.1+/7+，一键装；2) 提词器跟读录音（语音跟随滚动、随手标记口误，take 元数据/字幕/报告打包）；3) AI 助手剪辑：转录、估算机位同步与漂移、生成候选剪辑（标出转录或边缘问题），你决定留什么；4) HTML 动效板（排版/图表/揭示/遮罩/转场）按频道风格改色改字，交接文件夹进 Resolve/Premiere：已批准 WAV、逐字稿、源片关联剪辑计划、渲染板、字幕与完工清单。
+- 什么时候用 / 常见坑：Windows 向 YouTube 口播创作者、想「机器起草、人拍板」的人；与库内 sirioberati/praseesh369 同名系统不同仓，本条为 palash-alt 版（PowerShell 一键装 + 可视化面板 + 逐角色 Agent 指导文件），选型别混淆。
+
+**适用场景**：Windows 上做 YouTube 口播/讲解、想把提词录制与候选剪辑串成一条线的人。
+
+**怎么用它搞钱**：接「YouTube 口播代剪 + 动效板包装」单，按条收费；或把调好的动效板与交接流程做成频道标准化服务。
+
+**来源**：[palash-alt/youtube-ai-video-editing-system](https://github.com/palash-alt/youtube-ai-video-editing-system) · ⭐121 · MIT · 最近推送 2026-12-05（GitHub API 核验，README 已读）
+
+### 金尘马 AI 视频剪辑：中文口播审定稿驱动剪辑，纯字幕或暗黑科技风
+
+**核心提炼**
+- 解决什么问题：中文口播原片想剪成带字幕或暗黑科技风的成片，但逐字稿审稿、剪原声、调停顿、加字幕、做动效全是手活——一个给 Agent 用的本地中文口播剪辑 Skill，审定稿驱动剪辑。
+- 核心用法（3 步）：1) 把仓库装成 Agent Skill（Apple 芯片 Mac 已验证；基础剪辑用 uv、MLX Whisper、FFmpeg；暗黑科技风另需 Node.js 22+ 与 HyperFrames）；2) 原片交给 Agent，先转逐字稿，你划掉重录的句子，它按审定稿剪原声、调停顿、加字幕；3) 选纯字幕（确认粗剪后导出）或暗黑科技风（按口播挑 MG 动画，用你自己的画面、数据和录屏做成片）；自带《月有圆缺》示例可直接跑通验证。
+- 什么时候用 / 常见坑：中文口播、讲解类视频；逐字稿可用本地 Markdown 或飞书审；经 @jinchenma_ai 12-03 教程帖引入（视频演示 13 分钟，方法在视频里，本条以仓库 README 为准）。
+
+**适用场景**：中文口播创作者；想「审稿驱动剪辑」、不要云端上传的人。
+
+**怎么用它搞钱**：接「中文口播精剪 + 暗黑科技风包装」代工单，按条收费；或把审定稿流程做成口播账号的剪辑 SOP 卖课。
+
+**来源**：[jinchenma94/jinchenma-ai-video-editing](https://github.com/jinchenma94/jinchenma-ai-video-editing) · ⭐83 · MIT · 最近推送 2026-12-05（GitHub API 核验，README 已读）
+
+### video-editing-skill：纯 Bash + FFmpeg 的剪辑 skill，6 个脚本串成一条命令
+
+**核心提炼**
+- 解决什么问题：让 Agent 剪视频时，它总去拉笨重的 Python 库、起运行时，还串不起来——纯 Bash + FFmpeg 的剪辑 skill，6 个脚本可组合：裁剪、跳切、字幕、叠加文字、变速，一条命令串完。
+- 核心用法（3 步）：1) 只要 FFmpeg 与 Whisper，零其他运行时依赖；2) 链式调用：trim → jump cut（智能去静音、可调阈值）→ speed → caption（Hormozi/标准/极简 3 种风格直接烧录）→ overlay；3) Whisper 本地转录出 SRT，不走云端；OpenClaw/Claude Code/Codex 通用，每个脚本也可独立跑。
+- 什么时候用 / 常见坑：想用终端命令拼剪辑流水线、素材留本地的人；与库内 Python/Remotion 路线互补，本条胜在轻（Bash 可组合、无运行时）。
+
+**适用场景**：习惯终端、想把剪辑写成可复用命令的创作者与 agent 开发者。
+
+**怎么用它搞钱**：接「短视频批量精剪」——把 trim/去静音/烧字幕串成一条命令批量跑，按条收费；或把这套 Bash 流水线做成剪辑自动化咨询。
+
+**来源**：[6missedcalls/video-editing-skill](https://github.com/6missedcalls/video-editing-skill) · ⭐58 · MIT · 最近推送 2026-12-04（GitHub API 核验，README 已读）
+
+### Motion Video Director：Claude Code 当动态设计 + 剪辑 + 配音三人组
+
+**核心提炼**
+- 解决什么问题：想做带动态图形的解说/广告片，但不会 AE/Premiere——一个 Claude Code skill 把 coding agent 变成「动态设计 + 剪辑 + 配音」三人组，全部本地渲染。
+- 核心用法（4 步）：1) 装成 Claude Code/Codex/Cursor 的 skill；2) 流程固定带审批关卡：先审脚本、再审计划、再看预览，最后才全量渲染；3) 动态图形与解说动画用代码画（Canvas/SVG/Three.js/GSAP），剪辑原片与口播（切、punch zoom、字幕、B-roll、人物身后文字），ElevenLabs 配音按词级时间对齐每镜，音效按帧同步、混音到平台响度 -14 LUFS；4) 出 9:16/16:9/1:1 MP4；示例含 Instagram 动效片与 56 秒 1080p SaaS 广告（配音 + 2D/3D 动画 + 全混音）。
+- 什么时候用 / 常见坑：动效解说、产品广告、SaaS 宣传片；仓库未识别 LICENSE，商用前需确认授权。
+
+**适用场景**：想做动态图形解说片、又不想学 AE 的个人与小团队。
+
+**怎么用它搞钱**：接「动效解说/产品广告代做」——按「脚本+动效+配音+混音」打包报价；或把调好的动效模板做成频道固定风格卖课。
+
+**来源**：[mattypark/Motion-graphics-skill](https://github.com/mattypark/Motion-graphics-skill) · ⭐218 · 暂无 LICENSE（商用前需确认授权）· 最近推送 2026-12-06（GitHub API 核验，README 已读）
+
+### Editroom：免费开源 Mac 剪辑器，40+ MCP 按钮让 AI 直接按时间轴
+
+**核心提炼**
+- 解决什么问题：AI 剪辑要么一键成片没法改，要么要学一整套剪辑软件——免费开源 Mac 剪辑器（7.5MB，4K 实时、无代理），自带 40+ MCP 按钮，AI 直接按按钮操作时间轴，交回来的是可手动微调的工程。
+- 核心用法（4 步）：1) Mac 下载 Releases 的 DMG 拖进应用程序（自动检查更新）；2) 剪辑功能齐全：调色（自带 LUT/曝光/白平衡）、变速、转场、逐字自动字幕、按画面内容搜素材、音频混音与响度目标、多轨时间轴、标记与 in/out 点；3) 接 MCP：AI（Claude/ChatGPT/Antigravity）按按钮导入素材、上轨、剪切、调位置、加标题、加转场、导出，全程时间轴可改；4) 开源可改：Xcode 工程可下载，按自己流程增删功能。
+- 什么时候用 / 常见坑：Mac 用户、想「大白话指挥 AI 剪、最后自己拖两下」的口播/教程创作者；经 @leaf_sanren 11-30、@0xluffy_eth 12-03 两篇 Gemini 4 教程引入；macOS 26 以上才有自动转写与字幕（macOS 14 能打开）。
+
+**适用场景**：Mac 上做口播/教程/演示、想让 AI 接手粗剪又保留最终控制权的人。
+
+**怎么用它搞钱**：接「Editroom + AI 粗剪代工」——按「AI 粗剪 + 人工精修」报价；或把 Editroom MCP 接法做成 Mac 剪辑课。
+
+**来源**：[robbietilton/Editroom](https://github.com/robbietilton/Editroom) · ⭐2021 · MIT · 最近推送 2026-12-06（GitHub API 核验，README 已读）
+
+### SeeCut：AI 自己看片、自己质检、自己迭代的网感口播精剪
+
+**核心提炼**
+- 解决什么问题：数字人/真人口播想剪成「网感」动效短视频，但 AI 剪完没人质检、越改越偏——一个让 AI 自己看片、自己质检、自己迭代的 skill：理解素材、找真证据、编排渲染、两两对比挑赢的那版，最多 3 版，每版必须肉眼可见进步。
+- 核心用法（5 步）：1) 装成 Claude Code 等 coding agent 的 skill；2) See：接 Gemini（经 Antigravity CLI）直接看视频（不抽截图），素材理解与质检都靠它；3) 评委校准过：打绝对分不可靠，「两条比哪条好」才可靠，质检用两两对比、交换位置各跑一次都赢才算；4) Loop：每版先过硬伤检查，再与上一版两两对比，赢了才采纳；5) 找真证据：口播提到什么就截真的网页/界面/案例当画面证据，禁假界面凑画面；可选推成剪映分层草稿微调。
+- 什么时候用 / 常见坑：数字人/真人口播剪网感动效短视频；PolyForm Noncommercial 1.0.0 许可，商用受限、商用前先确认授权；经 @leaf_sanren 11-30 教程引入（其旧管线）。
+
+**适用场景**：做数字人口播、想让 AI 自己看片质检迭代的创作者。
+
+**怎么用它搞钱**：接「数字人口播网感精剪」代工单，按条收费；或把「AI 自质检迭代」流程做成口播剪辑的验收标准卖给同行。
+
+**来源**：[YeJe-cpu/SeeCut](https://github.com/YeJe-cpu/SeeCut) · ⭐566 · PolyForm Noncommercial 1.0.0（商用受限）· 最近推送 2026-12-05（GitHub API 核验，README 已读）
+
+### vibe-motion/skills：Vibe Motion 动效 + 声音 skill，单点特效拿来就用
+
+**核心提炼**
+- 解决什么问题：想做 Vibe Motion 动效视频，但不知道从哪个骨架起手——一套动效 + 声音 skill：聚光灯、K 线、3D 地球等单点特效拿来就用，配声音 skill 自己去开源音效库找音效、编 BGM。
+- 核心用法（3 步）：1) `npx skills add vibe-motion/skills` 交互式安装（空格选 skill，建议全装；按 Agent 选存放路径）；2) 技能含 perspective-illusion（日式透视错觉循环插画 3D 视频）、ruler-progress-render（尺子进度动画）、claude-typer 等单点特效；3) 动效做完装 sound skill 配音效与 BGM；经 @leaf_sanren 11-30 教程引入（2059★ 为文中数字，以 GitHub API 为准 2462★）。
+- 什么时候用 / 常见坑：Vibe Motion 动效片、产品宣传片、数据可视化动效；仓库未识别 LICENSE，商用前需确认授权。
+
+**适用场景**：想快速拼动效片、不想从零写渲染代码的创作者。
+
+**怎么用它搞钱**：接「动效短片代做」——按单点特效组合报价；或把调好的动效组合做成模板包卖给同行。
+
+**来源**：[vibe-motion/skills](https://github.com/vibe-motion/skills) · ⭐2462 · 暂无 LICENSE（商用前需确认授权）· 最近推送 2026-12-06（GitHub API 核验，README 已读）
+
+### gbro-collage-broll：半调纸拼贴 B-roll，一句口播压成一个视觉隐喻
+
+**核心提炼**
+- 解决什么问题：口播里一句话想配个高级编辑风 B-roll，但现成素材总不对味——把约 5 秒口播文稿压成一个视觉隐喻，再生成半调纸拼贴组装动画 B-roll（纯色纸面色场 + 黑白 halftone 照片剪贴 + 彩色卡纸点缀，元素逐件滑入卡位组装，定格动画质感）。
+- 核心用法（3 闸门审批）：1) Gate 1 隐喻确认：只出视觉隐喻方案（核心意思/关键物件/底色/组装顺序），不生成图片视频；2) Gate 2 静帧确认：确认后才生成彩色拼贴静帧 + contact sheet，再次等你确认；3) Gate 3 视频生成：静帧通过后用 Gemini Omni Flash 首尾帧组装动画，附完整 QA（逐秒抽帧、首帧空场验证、尾帧对照）；批量模式支持部分通过；默认交付 9:16、5 秒、720×1280、24fps、无声 MP4，直接垫在口播下面。
+- 什么时候用 / 常见坑：口播/解说需要「一句话配一个视觉」的高级 B-roll 时；经 @leaf_sanren 11-30 教程引入（狗哥 @pyang1235005 的 skill，Neon 复刻其风格时读过骨架）。
+
+**适用场景**：做口播/商业杂志风视频、想给每句话配一个视觉隐喻的创作者。
+
+**怎么用它搞钱**：接「口播 B-roll 定制」——按「一句文稿一个拼贴动画」报价；或把拼贴 B-roll 做成口播包装服务按条收费。
+
+**来源**：[pyang5166/gbro-collage-broll](https://github.com/pyang5166/gbro-collage-broll) · ⭐2112 · MIT · 最近推送 2026-12-06（GitHub API 核验，README 已读）
+
+### video-editor：现成口播自动粗剪，停顿口误废案剔除 + 可复核审计报告
+
+**核心提炼**
+- 解决什么问题：现成口播视频粗剪最磨人：几百处几百毫秒的死寂气口要一个个排查、重讲口误容易漏删或手抖吞字、跳切边缘缺微淡化会出「咔哒」爆音——一个智能通用粗剪 skill，自动提停顿与口误删减，生成可复核的计划、审计报告与新视频。
+- 核心用法（4 步）：1) 装成 Claude Code/Codex 的 skill；2) ASR 字保护 + 滑窗分析提停顿及口误删减，验证替代话术不会一起被删；3) 区间内波形吸附 + 15ms 微淡化减轻接缝杂音；4) 正式使用前仍需复核语义与接缝听感；经 @I_am_oil_oil 12-02 工作流引入。
+- 什么时候用 / 常见坑：现成 MP4/MOV/MKV 口播/教程/会议/演讲粗剪；Screen Studio 原生工程用 screen-studio-editor、字幕用 oil-subtitle（同作者另两个 skill）。
+
+**适用场景**：录完口播想快速出粗剪、又要可复核计划的人。
+
+**怎么用它搞钱**：接「口播粗剪代工」——按「粗剪 + 审计报告」报价，突出可复核；或纳入日更视频代运营的粗剪环节降成本。
+
+**来源**：[oil-oil/video-editor](https://github.com/oil-oil/video-editor) · ⭐53 · MIT · 最近推送 2026-12-05（GitHub API 核验，README 已读）
+
+### oil-subtitle：本地视频转录、校对、烧录中文字幕，附章节进度
+
+**核心提炼**
+- 解决什么问题：本地视频要加中文字幕，但转录错字、术语错、章节进度都得手工弄——一个字幕 skill：转录、校对、预览、烧录一条线，支持章节进度与同时间轴英文字幕。
+- 核心用法（4 步）：1) 装成 Claude Code/Codex 的 skill；2) 转录后左侧实时预览字幕与章节进度、右侧逐句修改/删除/批量查找替换，确认后保存并烧录；中文与英文或数字之间默认补半角空格，预览/SRT/ASS/成片同一规则；3) 可把审校后中文字幕译成英文 SRT（保留原时间轴）；只要英文字幕文件时不启动预览/章节/烧录；4) 保存时自动比较人工修改生成待审报告，Agent 只把稳定安全的 ASR 映射写入词库，润色删句标点不污染词库；经 @I_am_oil_oil 12-02 工作流引入。
+- 什么时候用 / 常见坑：本地视频加中文字幕、要校对与章节进度时；仓库未识别 LICENSE，商用前需确认授权。
+
+**适用场景**：做中文口播/教程、要可校对字幕与章节进度的创作者。
+
+**怎么用它搞钱**：接「字幕代做」——按「转录 + 校对 + 烧录」报价；或把字幕校对流程做成课程/教程的交付标准。
+
+**来源**：[oil-oil/oil-subtitle](https://github.com/oil-oil/oil-subtitle) · ⭐137 · 暂无 LICENSE（商用前需确认授权）· 最近推送 2026-12-05（GitHub API 核验，README 已读）
+
+### oil-studio-skill：Agent 调用 Oil Studio 录屏 + 口播精剪，一句话开工
+
+**核心提炼**
+- 解决什么问题：录屏演示类视频最耗时间的是录制与剪辑两头：录时要盯提词器、录完要回听剪停顿口误——一个让 Agent 调用原生录屏工具 Oil Studio 的 skill：录制与剪辑一次交代，剪辑建议先审后生效。
+- 核心用法（4 步）：1) 装成 Claude Code/Codex 的 skill，配 Oil Studio（macOS Apple 芯片与 Windows 11 x64 Beta 原生录屏）；2) 一句话下单（「用 oil-studio 剪掉这段录屏里的重录和停顿」或「录一段这个网页的操作并导出」）；3) Agent 录制应用演示、按文字稿精剪重说与口误、收紧停顿、校对翻译字幕、生成章节与 AI 配音，导出 60fps MP4；4) 剪辑建议等你审，字幕纠错与章节立即生效、可撤销；经 @I_am_oil_oil 12-02 工作流引入（实测 37 分钟长视频剪成 24 分钟、186 处停顿收紧、42 处重复清理）。
+- 什么时候用 / 常见坑：屏幕录制 + 口播精剪（教程/演示/产品 walkthrough）；Oil Studio 本体为买断制软件（1 份授权 2 台设备，Mac 与 Windows 互通、共用 .oilstudio 工程），skill 本身免费开源 MIT。
+
+**适用场景**：做教程/产品演示录屏、想「录完直接出精剪」的独立开发者与讲师。
+
+**怎么用它搞钱**：接「录屏教程代剪」——按「录制 + 精剪 + 字幕 + 章节」打包报价；或把 Oil Studio 流程做成教程类账号的录制剪辑 SOP。
+
+**来源**：[oil-oil/oil-studio-skill](https://github.com/oil-oil/oil-studio-skill) · ⭐29 · MIT · 最近推送 2026-12-06（GitHub API 核验，README 已读）
+
 ## 相关分类
 
 - 总索引：[x-viral-video-skills](https://github.com/kkone1238899/x-viral-video-skills) —— 13 个分类导航
@@ -1699,3 +1907,4 @@
 - 2026-11-23：早档新增 8 条（X 6 条：18 仓拼 GTA VI 游戏剪辑流水线 / 本地短视频外包半小时批量出 3–5 条 + 包月 1,980 元 / OpenMotion 参考视频逆向复刻转场重建 / wallstreet-explainer 一个选题自动剪出华尔街式财经解说片 / Codex 规划 + WorkBuddy 执行双模型分工 + 踩坑帖 / video-autopilot-kit 剪辑方法论 + 自动化流程 + 质量检查全开源；GitHub 2 个项目：praseesh369/youtube-ai-video-editing-system / dean9703111/auto-edit-workspace；6 帖正文与时间戳均经 fxtwitter API 核验（XuShifu100 踩坑自回复同串直读）；去重：KOF97AI 18 仓与 11-22 晚档导演库 13 仓重合跨库去重、@ohyeahx1 VEED agent 仅功能清单无步骤、@Stanllll6o OpenMontage 库内已有均不重复计；仓库星数与许可经 GitHub API 核验（nexu-io/openmotion ⭐15,338 Apache-2.0、HeyChengC/wallstreet-explainer ⭐832 暂无 LICENSE、Hao0321/video-autopilot-kit ⭐2,350 MIT）；另刷新 OpenMontage 星数 79,214→82,418；浏览器报告 9 条命中时间均与 API 原文一致，无偏差；X 搜索 until 日期过滤不可靠、窗口前半段（11-10–11-21）首屏未见符合标准新帖，存在漏检可能；覆盖至约 09:10，之后新帖不在本次范围；commit：73420b4f)
 - 2026-11-23：午档新增 10 条（X 10 条：APOB × Seedance 2.5 三十秒连续故事工作流（Article 全文直读） / ChatGPT + CapCut 口播剪辑 / raea 代码驱动本地 GPU 渲染 / browser-use/video-use Agent 按日常语言剪出 MP4 / ChatCut 拆片 + 字幕 A/B 对照教程（Article 全文直读） / Linnea 代码视频人工微调闭环 / 自动剪辑留存白判断原则 / 三 AI 分工 + 人工抠帧边界 / DaVinci Resolve 渲染脚本自动化（边界） / ChatGPT 六步零剪辑基础工作流；12 帖正文与时间戳均经 fxtwitter API 逐条直读核验（@Eileeness160708 与 @apob_ai 所链 Article 全文分别经 fxtwitter API 与 live browser 直读）；浏览器报告偏差已按原文纠正（@apob_ai 钩子帧与参考表提示词实为鱼形糕点生存故事、非书桌整理，浏览器版“近 50% 返工”“最弱画面标为新原点”原文未见不采用；@Eileeness160708 分镜时间码以 Article 原文 0.00–3.12/3.12–5.00/5.00–12.00/12.00–14.56/14.56–18.00 为准，2.08 秒核查点为字幕位置对照非“声音比动作先 0.1 秒”；@shenxiankk “多智能体并行做动画、生成 EDL”为评论区说法、原帖正文未写不采用；@GtfCyres 本帖仅第 5 步，其余步骤为同串标题）；去重：@xqliu AutoClip 与流水线库 zhouxiaoka/autoclip 条目同产品不重复计（该仓当日 API 核验 ⭐13,789 MIT，较 11-16 的 10,518 上涨）；剔除：@swordBluesy Gemini 一句话生成视频（生成侧、类目漂移）；仓库星数与许可经 GitHub API 核验（shinyobjectz/raea ⭐4,460 FSL-1.1 非开源许可、browser-use/video-use ⭐31,465 MIT、emircesur/Linnea ⭐79 MIT）；8 组关键词×Latest，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 15:05，之后新帖不在本次范围；commit：b965bb19)
 - 2026-11-23：晚档新增 7 条（X 7 条：Codex 剪视频省 token 2 分钟片 10%→3% / AI 商业广告片全流程 5 步（Article 全文直读） / 免费 AI 创作工作流 10 步工具栈 / 7 个 Claude 提示词之第 7 条每周视频生产系统 / WorkBuddy 模板剪辑实测：口播 33 积分/54 分钟、文章转视频 1.7 小时（Article 全文直读） / 自动剪辑验收标准：可继续编辑的工程 / OpenScreen 录屏删字幕句子剪画面；7 帖正文与时间戳均经 fxtwitter API 逐条直读核验（@Gablego 与 @Miracleeliu 两篇 Article 全文直读）；浏览器报告偏差已按 API 原文纠正（@awangev8 的 ffprobe/faster-whisper/edge-tts 模型分工表在 API 原文未见不采用，以原文 4 步 skill 流程 + 3 个省额度技巧 + 模型分工表为准；@HeyThani 视频时长为 48 秒非 41 秒）；去重：@tantanyuli Concat 与 @Manorgw OpenMontage 库内已有不重复计（Concat 帖称 1.1K★ 与 API 核验 19,765★ 不符，以 API 为准）；@wherecall1 与 @lunacansay 的 autoclip 与流水线库同产品不重复计（该仓当日 API 核验 ⭐14,115 MIT，较午档 13,789 上涨）；剔除：@Aygramm_ Pollo MCP（付费合作、正文未展开步骤、方法只在视频里）；@yyw2026 loudnorm -16 LUFS（单句技巧、ffmpeg 命令正文未贴出）；@arito_si Pixels 4.0 YouTube 出海指南（运营漂移，剪辑仅一句话）；@HeyThani 14 仓剪辑合集（仅点名 5 个、无仓库链接，Video Use 与 Auto Editor 库内已有，Claude Eyes/Take One/DaVinci Resolve MCP 无法从帖子确认具体仓库）；仓库星数与许可经 GitHub API 核验（getopenscreen/openscreen ⭐7,883 MIT；jub0t/Concat ⭐19,765 AGPL-3.0、较 11-10 的 16,192 上涨；OpenMontageInc/OpenMontage ⭐82,591 AGPL-3.0、较早档 82,418 上涨；zhouxiaoka/autoclip ⭐14,115 MIT）；另刷新库内 Concat 与 OpenMontage 两条目星数；10 组关键词×Latest，登录态正常、全程只读无互动、未遇真人验证；覆盖至约 21:17，之后新帖不在本次范围；commit：f4ddc6a）
+- 2026-12-06：早档新增 16 条（X 5 条：X 站内剪辑工具 + Grok Bot 批量剪辑 + 1 长 N 切片（@Hamburgerai，边界） / 豆包工作 + 剪映大测评 5 项实测（@alin_zone） / Gemini 4 三剪法：Editroom + Vibe Motion + 数字人口播（@leaf_sanren，@AYi_AInotes 转述补充并入） / AI Agent + 4 Skill 视频工作流（@I_am_oil_oil） / Gemini 4 自动剪辑 8 段提示词（@0xluffy_eth）；GitHub 11 个项目：YouTube AI 剪辑系统 Windows 版（palash-alt） / 金尘马 AI 视频剪辑 / 纯 Bash 剪辑 skill / Motion Video Director / Editroom / SeeCut / vibe-motion skills / 半调纸拼贴 B-roll / oil-oil 视频粗剪 + 字幕 + 录屏剪辑 skill；5 帖正文与时间戳均经 fxtwitter API 核验（@leaf_sanren 与 @0xluffy_eth 两篇 Article 全文已读，@Hamburgerai Article 全文已读；@YikunChen1983 转述帖无方法不单独计，jinchenma 仓已入 GitHub 表）；去重：@leaf_sanren 11-30 教程与 12-03 创意总监库同作者帖不同内容不重复；GitHub 文档关键词 `ai video editing` / `auto edit video` 均已跑（后者仅已入库 gabuldev），补充关键词 `video editing skill` 命中 4 个新仓；X 浏览器端真人验证仍在（12-06 约 08:56 打开 X 即重定向至 x.com/account/access，需手机扫码，按红线立即停手，未刷新/绕过/扫码/互动；12-04 午/晚、12-05 早/午/晚五档同状）；补救 Google 搜索 8 组＋fxtwitter 逐条直读；未查完如实注明：X Latest 时间线未能直接翻阅（Google 索引有延迟，未收录的新帖可能遗漏）、评论区推荐与引用链未系统翻阅、视频类帖子口播未转录、图片内提示词未展开、@leaf_sanren Article 第 5 节为图片未逐字展开；老条目星数刷新 20 个：FireRed-OpenStoryline 3659→3791、claude-remotion-skill 908→1585、akari-video 213→215、ai-video-editing-skill 178→193、YouTube-AI-Video-Editing-System 132→179、AIEV 156→165、oh-my-cassette 216→217、OpenCut 66→77、open-edits 61→76、favstash 62→134、eva-video-style 49→114、auto-edit-video 120→128、AIEVv2 138→149、auto-edit-workspace 67→96、chatgpt-video-editing-skills 616→648、video-editing-skill 209→219、cutcraft 53→55、heditor 113→124、vertical-video-editing-skills 69→78、video-shotcraft 18190→25131；暂缓：oil-oil/oil-media-skills 19★ 未达收录线、heygen-com/hyperframes-launches 750★ 为发布片源码参考非工具不入表；覆盖至约 09:10，之后新帖不在本次范围；commit：待补正）
