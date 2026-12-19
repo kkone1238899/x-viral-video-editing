@@ -2344,10 +2344,11 @@
 
 **核心提炼**
 - 解决什么问题：清单帖让你一次装十几个工具做「视频工作室」，但每个 Skill 能读你的文件、能跑脚本、能联网——装之前没人核验，环境和凭证先出事。作者把 7 个候选逐个核验，最后只装 1 个。
-- 核验结论（作者判断）：装 masonmosen/muse-video-prompt-skill（⭐934 MIT，GitHub API 核验）——六段式视频提示词+多段拼接+抽帧验收，结构小，唯一脚本只调本地 ffmpeg 抽帧，不联网、不碰凭证；隔离试用 mvanhorn/last30days-skill（选题调研有增量，但脚本与凭证面宽，只跑无 key 免费层、不用 cookie 登录态）；暂缓 LuoJiangYong/muse-video-skill（策划强但体量大、脚本未全量审计）与 jub0t/Concat（库内已有，是剪辑器不是生成器）；跳过 D4Vinci/Scrapling（与内置浏览器重叠、含反爬绕过卖点）与 jasonbitsmith/muse-skills（只是 README 提示词清单，无 SKILL.md、无许可证、维护停滞）；条件推荐 google-gemini/gemini-api-cli（官方但实验版，媒体能力要付费 key，用前设费用上限）。
+- 核验结论（作者判断）：装 masonmosen/muse-video-prompt-skill（⭐949 MIT，GitHub API 核验）——六段式视频提示词+多段拼接+抽帧验收，结构小，唯一脚本只调本地 ffmpeg 抽帧，不联网、不碰凭证；隔离试用 mvanhorn/last30days-skill（选题调研有增量，但脚本与凭证面宽，只跑无 key 免费层、不用 cookie 登录态）；暂缓 LuoJiangYong/muse-video-skill（策划强但体量大、脚本未全量审计）与 jub0t/Concat（库内已有，是剪辑器不是生成器）；跳过 D4Vinci/Scrapling（与内置浏览器重叠、含反爬绕过卖点）与 jasonbitsmith/muse-skills（只是 README 提示词清单，无 SKILL.md、无许可证、维护停滞）；条件推荐 google-gemini/gemini-api-cli（官方但实验版，媒体能力要付费 key，用前设费用上限）。
 - 翻车教训换来的纪律：作者装完做柴犬短视频，第一版动作全乱（雪橇反拉狗、道具变两个），一周生成额度烧完。由此立规矩：生成前把动作链简化到一个方向、一个道具；生成后逐秒抽帧审计五项——方向、道具数量、支撑关系、表情、道具来源；任一项不过就内部重做，不发烂片、不自动重试烧额度。
 - 可抄的核验动作：装任何 Skill 前先让 Agent 只读核验并汇报——文件结构、脚本会执行什么、是否联网、是否读凭证/登录态、许可证与最近维护、与现有能力的重叠——给出装/隔离/暂缓/跳过结论，人确认后再装；不批量安装、不运行未经核验的代码。
 - 一句话总结：先跑通最小链路再逐个加工具，工具数量不是生产力，验收纪律才是。
+- 补充（2026-12-19 晚档 @wei_xiao65473 同仓实测）：Muse 内置视频单条 10 秒是硬上限、提示词靠自己写人物易崩；装 muse-video-prompt-skill 后六段式模板写提示词、按节拍拆段接续、ffmpeg 拼成 30 秒+，每段自动抽帧自查并写明哪些符合要求、哪些偏了；作者称装上实测闭环能跑通，装法是把仓库链接发给 Muse 让它自己装。仓库星数刷新 934→949（MIT，GitHub API 核验）。来源：[@wei_xiao65473 原帖](https://x.com/wei_xiao65473/status/2134185049406709979)（2026-12-19 15:12 北京时间，经 fxtwitter API 核验）。
 
 **适用场景**：被清单帖种草、准备给 Agent 装一排视频 Skill 的人；帮客户搭工作流要对安全负责的人。
 
@@ -2431,6 +2432,81 @@
 
 **来源**：[@aimarketinglift 原帖](https://x.com/aimarketinglift/status/2134114389045453116)（2026-12-19 10:31 北京时间，Article 全文经 fxtwitter API 核验；排名、耗时与账单倍数均为作者自述实测，未独立复核）
 
+### OpenAI 内部剪辑协作工具 Cutroom 拆解：审片链接里圈注讨论、聊定一键交卷，Agent 接着原工程改（@dotey 引 @chefbrent）
+
+**核心提炼**
+- 解决什么问题：多人合作做片子最耗精力的不是剪，是来回改稿——意见散在群聊和文档里，最后总得有人收集起来一条条对回具体画面再转达剪辑。Cutroom 是 OpenAI 开发者体验团队 Brent Schooley 自研的内部工具（今年 6 月第一版，已在内部多个团队使用，连公开演示片本身也是这套流程剪的），设计围绕多人协作 + Agent 接活改片，不是「一个人跟 AI 对话出片」。
+- 做法一，画面上圈注、按轮交卷：团队在同一个审片链接的具体画面上画圈留言、接力回复，讨论都绑在对应时间点上；讨论期间 AI 不插手，等大家达成一致把状态切到「反馈就绪」，整轮意见一次性打包发给 AI 修改——避免边聊边改、改完又推翻。
+- 做法二，Agent 接着原工程改、版本同链接：提交后不用人工整理修改清单，后台调度 Agent 自动找到当初剪片的电脑和 Codex 会话，带着原素材和上下文继续改；v1 到 v10 所有版本挂在同一链接下，不用在群里翻「最终版2/最终版3」。
+- 做法三，审美拿不准放备选小样拍板：审片页右侧设「决策」栏，AI 遇画面/风格取舍时不导出两条完整成片，只嵌几段备选小样并附推荐理由；团队勾选后，AI 下一轮把画面、旁白、剪辑节奏一并调顺。
+- 做法四，同屏对比 + 定稿才出全套：进度条标出每处修改，可一键跳转、拖滑块同屏对比新旧画面与配乐；改稿期全程轻量预览跑速度，状态切「已通过」才自动调高清原片渲染，打包输出 4K 母版、1080p 成片、字幕和封面图。
+- 边界：目前仍是 OpenAI 内部工具，作者希望 2027 年对外开放；底层不绑定固定剪辑软件，可接 HyperFrames 或 DaVinci Resolve 出片。宝玉另用模型还原了原型稿（链接见原帖），可当交互参考。
+- 一句话总结：传话、管版本、改稿、出片的杂活交 Agent，看片好坏、把控审美、拍板留给人。
+
+**适用场景**：多人审片改稿频繁的团队（品牌片、发布视频、客户片）；想给自己的 Agent 剪辑流程加「审片—反馈—改版」闭环的人。
+
+**怎么用它搞钱**：照这套四件套（时间点圈注、按轮打包反馈、版本同链接、决策栏备选小样）给客户搭审片改稿流程当交付差异化——客户在一条链接里提意见，你的 Agent 接原工程出新版，改稿轮次和传话成本就是利润；先用现成工具拼（审片链接 + Agent 会话续改 + 预览/定稿两档渲染），不用等 Cutroom 开放。
+
+**来源**：[@dotey 原帖](https://x.com/dotey/status/2134194673623224419)（2026-12-19 15:50 北京时间，经 fxtwitter API 核验；引 @chefbrent 原帖 2026-12-19 09:28 北京时间；Cutroom 为内部工具、2027 年开放为作者说法，未独立核验）
+
+### 口播录制留一拍：片头片尾各留干净画面，剪辑不用贴着字下刀（@ntyxg）
+
+**核心提炼**
+- 解决什么问题：口播一按录制就开口、讲完立刻低头碰设备，剪辑时片头片尾没有干净画面可选，只能贴着第一个字下刀、拿最后半个字换干净切点。
+- 做法：按下录制后先看一眼镜头，停一拍再讲第一句——片头留一小段干净画面，剪的时候留不留都行。
+- 收尾同理：讲完留一拍再低头碰设备，尾帧干净，切点不用牺牲最后一个字。
+- 为什么值钱：这是录制端给剪辑端留的余量，零成本；尤其自动剪辑/去气口工具按字切分时，首尾有余量才不会切掉字头字尾，和午档口播气口参数表（开口 0.15 秒等）正好配套——参数管中间气口，这一拍管首尾。
+
+**适用场景**：自己录口播、给客户拍口播、批量录制带货/知识口播的人；用 AI 自动剪口播前先把素材录对。
+
+**怎么用它搞钱**：把「录制留拍」写进口播代拍/代剪的交付 SOP 和客户拍摄指引——素材首尾干净，自动剪辑一次通过率更高，返工和人工修切点的时间就是省下的成本；给客户培训时这条最容易显专业。
+
+**来源**：[@ntyxg 原帖](https://x.com/ntyxg/status/2134214815585587581)（2026-12-19 17:10 北京时间，经 fxtwitter API 核验）
+
+### 代码做视频 15 仓分组选型：出片引擎 / 动效画面 / 生成后期，画面字幕节拍全代码化（@MarkBaii）
+
+**核心提炼**
+- 主张：代码做视频和抽卡不一样——画面、字幕、节拍全是代码，改哪帧改哪帧，导出就是成片。作者称 15 个开源仓库逐个核实过链接和维护状态（星数为作者口径，下注本档 GitHub API 抽验值）。
+- 出片引擎组：HyperFrames（HTML/CSS/JS 写画面直接渲染 MP4，天生给 Claude Code 类 Agent 用，库内已有）；Remotion（React 组件逐帧做视频，生态最成熟，注意商用有自己的许可证、不是纯 MIT）；Revideo（TypeScript 代码剪视频，自带编辑器和 API，官方教让 Claude 写场景，本档核验 ⭐4,289 MIT）；Motion Canvas（带时间轴和预览编辑器的代码动画，配音同步做得最好，适合讲解类，本档核验 ⭐21,386 MIT，库内此前未收）；Manim（Python 数学/科普动画，3Blue1Brown 同款）。
+- 动效与画面组：Three.js（网页 3D 标准库，3D 场景渲染成视频素材）；Anime.js（轻量动画引擎，DOM/SVG/Canvas 通吃）；Motion（Framer Motion 继任者，React 动效）；GSAP（老牌高性能动画引擎，插件现全免费）；p5.js（创意编程库，生成艺术和动态视觉素材工厂）。
+- 生成与后期组：ComfyUI（节点式 AI 生成引擎，Wan、LTX 等视频模型可接，Agent 可用 API 调用）；MoviePy（Python 代码剪视频：切割、合成、特效、字幕一条龙）；auto-editor（自动剪掉静音和废话、还能生成字幕，口播救星，库内已有）；faster-whisper（超快语音转文字，字幕管线核心，库内已有）；FFmpeg.wasm（浏览器里跑 FFmpeg 转码、不用装东西，本档核验 ⭐18,043 MIT，库内此前未收）。
+- 怎么选（按任务分工，不全装）：讲解/科普动画先看 Motion Canvas 或 Manim；产品/发布片动效用 HyperFrames 或 Remotion（注意 Remotion 商用许可）；口播粗剪 auto-editor + faster-whisper 出字幕；网页端轻转码/预览 FFmpeg.wasm；3D 素材 Three.js。与午档「三模型五维选型」配套：那条选模型，这条选代码工具链。
+
+**适用场景**：用 Claude Code 类 Agent 做视频、想一次看清代码工具链全图再按需装的人；给客户搭代码出片流水线做选型底稿。
+
+**怎么用它搞钱**：按客户片型从三组各挑 1–2 个拼最小链路接单（讲解片、发布片、口播片各一套），报价卖「可改帧、可复跑的工程」而不是一次性成片；选型时把许可证（尤其 Remotion 商用条款）写进方案，是专业度和避坑卖点。
+
+**来源**：[@MarkBaii 原帖](https://x.com/MarkBaii/status/2134260056028053517)（2026-12-19 20:10 北京时间，经 fxtwitter API 核验；清单星数为作者口径，Revideo/Motion Canvas/FFmpeg.wasm 三仓星数与许可经 GitHub API 核验）
+
+### weilanx-claude-videos：Claude Code 写 Remotion 代码出科普片，8 套画风组件 + 50 多期成片源码 + 参考片蒸馏（@zureA255062）
+
+**核心提炼**
+- 解决什么问题：一条像样的动画科普视频，找素材、画分镜、拉关键帧、对齐字幕和配乐，一个人折腾两三天不一定出片（作者口径）。这套开源工程让 Claude Code 直接写 Remotion 代码生成整条成片，人物、图表、字幕卡点、音效全靠代码跑出来。
+- 资产一，8 套可复用画风组件库：黑金光影博弈论、FPS 战术屏、中国古代灯火史话、暖纸工作台、像素科普、暗场动效等已拆好，不是玩具 Demo，仓库里放了 50 多期完整成片源码可抄结构。
+- 资产二，8 个 Claude Code Workflow Skill：丢一个主题或口播字幕，它按风格配方写分镜、卡配乐重拍、抽帧自检、直接渲染导出——分镜/卡点/验收/出片一条链。
+- 资产三，参考视频蒸馏流程：刷到喜欢的动画风格，让 Agent 逐镜头拆出配色、字体、动效参数，沉淀成自己的新风格组件包——风格资产越攒越多，而不是每条从零调。
+- 核验：仓库 Azure12355/weilanx-claude-videos，本档 GitHub API 核验 ⭐322、MIT、最近推送 2026-11-07（作者称 317 星，量级对得上）；原帖称 GitHub 地址在第一条评论，本档按仓库名搜索定位。
+
+**适用场景**：做知识科普/动画讲解号、想用代码批量出片又不想从零搭 Remotion 工程的人；需要沉淀自己画风资产的团队。
+
+**怎么用它搞钱**：拿现成画风组件 + 成片源码改主题接科普/讲解片代做，先用 8 套画风出样片让客户选，选定后按风格配方批量复跑；参考片蒸馏流程可单独卖「把客户喜欢的风格做成专属组件包」，风格包本身就是可复购资产。
+
+**来源**：[@zureA255062 原帖](https://x.com/zureA255062/status/2134264995093340473)（2026-12-19 20:30 北京时间，经 fxtwitter API 核验；仓库 [Azure12355/weilanx-claude-videos](https://github.com/Azure12355/weilanx-claude-videos) 星数与许可经 GitHub API 核验；两三天出片为作者口径）
+
+### AI 剪口播成本实测：外包 560 元近 3 天 vs Claude 约 1.6 美元 40 分钟，目标日出 5 条（@Aryaccl）
+
+**核心提炼**
+- 实测对照（作者自述）：两条同类小红书口播视频，写稿录制都不到 20 分钟；一条是 2000 元的广告单，花 560 元找人剪、耗时近 3 天；另一条用 Claude 剪，消耗 20 美元套餐 8% 的 token、约 1.6 美元，第一次调试花了快 40 分钟出片。
+- 读法一，成本结构变了：剪辑边际成本从「按条付人工」变成「订阅套餐里的 token 占比」，1.6 美元是套餐折算口径、不是现金支出，引用时要注明；真正的瓶颈从剪辑产能变成写稿录制和选题。
+- 读法二，第一次调试 40 分钟是固定成本：流程调通后作者目标是「一天录 + AI 剪出 5 条」——值钱的是把调试成果沉淀成可复跑流程（字幕样式、切点规则、导出规格），而不是每条重新调。
+- 边界：单一样本、作者自述，未给成片质量对照和返工次数；560 元外包价与 2000 元广告单价均为作者口径。适合当定价/产能测算的参考锚，不当行业均价。
+
+**适用场景**：做口播号、纠结外包剪辑还是自己上 AI 剪的人；给口播客户报价前测算产能的人。
+
+**怎么用它搞钱**：把这组数字当销售锚——给口播客户卖「录制 + AI 剪辑日更包」时，对照外包 560 元/条近 3 天，你的交付是当天出片、成本结构允许打包月费；先调通一条标准流程再卖产能，调试时间摊到月包里而不是按条算。
+
+**来源**：[@Aryaccl 原帖](https://x.com/Aryaccl/status/2134268736253169858)（2026-12-19 20:44 北京时间，经 fxtwitter API 核验；成本与耗时均为作者自述，1.6 美元为套餐 token 折算）
+
 ## 相关分类
 
 - 总索引：[x-viral-video-skills](https://github.com/kkone1238899/x-viral-video-skills) —— 13 个分类导航
@@ -2472,3 +2548,4 @@
 - 2026-12-06：晚档新增 8 条（X 8 条：一条长视频切 30 条竖屏短视频五步流：whisper.cpp 转录 + Claude 选 moments.csv + ffmpeg/auto-editor 批量剪 + 六平台文案 + MCP 排期（@swordBluesy，编译 Bhavik Agarwal 教程） / Chatcut 反向接 Codex/Antigravity CLI 避会员 + Skill 封装商单教程 + 爆款带货复刻（@chenshuiqing1，生财有术线下分享） / 房产自媒体 AI 矩阵剪辑三坑 + 两条产线硬规矩（@zzaildh1314） / CapCut 12 月 4 日接入 ChatGPT（MCP，美国账号可用）：对话出粗剪→Open CapCut project 跳编辑器改独立轨道（@8vFpM2F5DF948） / 复刻 Claude 宣传片高级感 6 步：Anthropic 美学拆解 + 六段式生图模板 + 锁机位 + 脚本化后期 + 抽帧验收（@xiaomiaode5383） / Grok Bot 对话里剪完整支 MV：59 镜头踩节拍 + 54 句歌词字幕对人声（@GitTrend0x 转述 @RichSilver） / 一人唱片团队 9 步：写词→作曲→封面→长视频 MV→22 秒宣发→QC 核对单（@7998l201） / 给 AI 成品样板才知道剪辑格式：播客主 15 分钟出成片 + 3 条 Shorts（@AndriiStakhov，转述 David DiNardo，边际）；GitHub 0 个——按规则 GitHub 搜索一天一次、早档已做；8 帖正文与时间戳均经 fxtwitter API 逐条直读核验（两篇 Article 全文已读）；浏览器报告多处偏差已按 API 原文纠正（@swordBluesy 筛选标准/免费版积分说法/第四步定性、@chenshuiqing1 总结句、@zzaildh1314 三坑表述、@xiaomiaode5383 五条美学规则/圆环直径为画面高度 55%/单次出图 x2/缩放比例 0.76–1.12、@GitTrend0x "66 秒"实为 66 赞、@7998l201 方案数为 5 套非 5×4 首/音频时长说法/每批最多 6 段）；去重：Chatcut 与库内 @msjiaozhu 工作流及 ChatCut+Skill 对照条目不同角度、CapCut 接入 ChatGPT 与库内三轮试跑法条目不同角度（本条为 12 月 4 日正式上线实测更新）、Grok Bot MV 与库内 10-28 @aimagicomj 一台电脑做 MV 不同流程、7998l201 与库内 @hetzerLin 音乐 MV 工作流不同方法；剔除：4 条疑似命中原帖不可见（@BatBet114 video-shotcraft、@lyrichu001 quso.ai 推广、@windcoming2026 16 仓清单、@TraceJie 英文反派独白 Article）均未计入；X 登录态正常，未遇真人验证（自 12-04 起验证拦截后，12-06 午档恢复、晚档持续正常）；17 组关键词×Latest＋5 位作者时间线抽查，登录态正常、全程只读无互动；未查完如实注明：各关键词组只翻首屏、评论区与引用链未逐条深挖、视频类帖子口播未转录、@0xluffy_eth 未单独翻时间线到底、覆盖至约 21:10，之后新帖不在本次范围；仓库星数经 GitHub API 核验（whisper.cpp 55,948★ MIT）；commit：d18d37cb）
 - 2026-12-19：早档新增 19 条（X 9 条：FrontierCutBench 13 个剪辑智能体无一及格 / MakeMyClip 本地逐字稿剪口播 / HyperFrames 隔离实测 23 秒渲 1080P 标题动画 / Muse 剪视频 6 技能按场景选型 / ChatCut 接入微信 6 场景（付费合作） / 驯服视频 Agent 100 镜头 6 门基本功 / DaVinci Resolve 整片交 AI 剪双检规则 / Kanvis Studio 口播成片四步 / HyperFrames Auto-Edits 零提示词自动剪；GitHub 10 个项目：Recordly / pyJianYingDraft / Popost / herk-edit-kit / capcut-mate / BaoCut / capcut-cli / yt-short-clipper / blotato/contentskills / clips-studio；9 帖正文与时间戳均经 fxtwitter API 逐条直读核验（三篇 Article 全文已读），浏览器报告偏差已按原文纠正（FrontierCutBench 为 9 个类别非 11 赛道、cc777ai 清单与报告不符且过薄未收、guochen622 OpenFilm 与 jaywcjlove AutoClip 库内已有去重）；仓库星数与许可经 GitHub API 核验，README 逐个读过；老条目星数刷新 66 行（OpenMontage→89,517、rea-video→20,177、lemo-opuscar→30,870、Concat→28,395、video-shotcraft→27,842、openmotion→20,301、ffmpeg-skill→17,711、autoclip→24,510 等，valorant-ai-clip-editor 与 praseesh369/youtube-ai-video-editing-system 两仓 API 返回 404 保留原值注明）；X 登录态正常未遇真人验证（12-18 晚档验证拦截后恢复）；16 组关键词×Latest+since:2026-12-07，未查完如实注明：多数 量大组只看首屏至数屏约覆盖 12-17 至 12-19、未逐组翻到 12-07 边界，min_faves 控噪可能漏低互动帖；覆盖至约 12-19 09:00）
 - 2026-12-19：午档新增 7 条（X 7 条：HyperFrames 改字 12.5 秒重渲染 / 7 个视频 Skill 核验只装 1 个+抽帧审计纪律 / 15 万曝光 12 模块工作室拆解 8 步（@ruxiayu 三节点版并入） / 代码日更 4 条节奏表+7 工具分工 / X 长文转抖音四步管线出 5 个文件（@leaf_sanren+@cashinmyhouse 合并） / 口播气口毫秒级参数表 / 代码做视频三模型五维选型；另补充库内 muse-ugc-skills 条目审片校准机制并刷新星数 149→158，不单独计条；GitHub 0 个——按规则 GitHub 搜索一天一次、早档已做；11 帖正文与时间戳均经 fxtwitter API 逐条直读核验（三篇 Article 全文已读，@AdrianPunk115 参数表出自其引用 12-18 长文全文），浏览器报告偏差已按原文纠正（@EthDamao 7 候选构成、@aimohhh 实为 OpenTV 短剧工作台属流水线类目记信号、@AdrianPunk115 为 12 秒干声克隆非 12 帧微调、@leaf_sanren 4.7 万播放为 @cashinmyhouse 自述数据）；去重/剔除：@ruxiayu 并入拆解条、@xianqing06 Cinetic 与导演库同仓跨库去重、@cc777ai 18 插件仅清单无逐项方法过薄、@shiyidmtc 与库内 muse-ugc-skills 同仓只作补充；仓库星数与许可经 GitHub API 核验（masonmosen/muse-video-prompt-skill ⭐934 MIT、bmz404/Cash-Article-2-Video ⭐18 MIT、bmz404/ReelCue ⭐274 MIT）；6 组关键词×Latest+since 北京时间 09:00，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：各组量大均未翻完 09:00–15:00 全窗（AI剪辑组约翻到 14:00、剪辑 skill 组约翻到 11:00、英文与工具组只看首屏至数屏），09:00–11:00 低互动帖可能漏检，博主时间线未系统抽查，配图/视频未逐帧读；覆盖至约 12-19 15:00）
+- 2026-12-19：晚档新增 5 条（X 5 条：OpenAI 内部剪辑协作工具 Cutroom 拆解四件套（@dotey 引 @chefbrent） / 口播录制首尾留一拍（@ntyxg） / 代码做视频 15 仓分组选型（@MarkBaii，Motion Canvas/FFmpeg.wasm 库内新收） / weilanx-claude-videos 科普片工程 8 画风+50 多期源码+参考片蒸馏（@zureA255062） / AI 剪口播成本实测外包 560 元近 3 天 vs Claude 约 1.6 美元 40 分钟（@Aryaccl，作者自述）；另补充午档 EthDamao 条目 @wei_xiao65473 同仓实测（10 秒上限→拆段 ffmpeg 拼 30 秒+抽帧自查）并刷新星数 934→949，不单独计条；GitHub 0 个——按规则 GitHub 搜索一天一次、早档已做；7 帖正文与时间戳均经 fxtwitter API 逐条直读核验（15:12／15:50／16:57／17:10／20:10／20:30／20:44 北京时间），浏览器报告偏差已按原文纠正（@facaishijia OpenMontage 库内已有两条、星数早档已刷新至 89,517，本档 GitHub API 核验 89,639 AGPL-3.0，去重不重复计；@wei_xiao65473 与午档同仓只作补充）；仓库星数与许可经 GitHub API 核验（Azure12355/weilanx-claude-videos ⭐322 MIT、motion-canvas/motion-canvas ⭐21,386 MIT、ffmpegwasm/ffmpeg.wasm ⭐18,043 MIT、midrender/revideo ⭐4,289 MIT）；5 组关键词×Latest+since 北京时间 15:00，登录态正常、全程只读无互动、未遇真人验证；未查完如实注明：AI剪辑宽词组量大未翻完（min_faves 过滤后约翻到 16:00，15:00–16:00 低互动帖可能漏检），代码组 15:00–16:00 段未确认翻完，候选 5 条未核验不入库（薛玉 662 技能合集 handle 未定位、@ManishAiTech 付费合作帖链接未定位、@leolindaily Article 未读全文、@cashinmyhouse/@cc777ai 新帖未核验）；覆盖至约 12-19 21:00）
